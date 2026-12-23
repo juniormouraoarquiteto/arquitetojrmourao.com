@@ -6,21 +6,22 @@ Portfólio oficial do estúdio **Junior Mourão · Arquiteto e Urbanista** (`CAU
 
 ```text
 junior-mourao-arquitetura/
-├── index.html             # Site principal completo (sem seção de depoimentos)
-├── em-construcao.html     # Página alternativa de manutenção/em construção
-├── README.md              # Instruções de publicação
+├── index.html               # Site principal completo
+├── em-construcao.html       # Página alternativa de manutenção/em construção
+├── README.md                # Instruções de publicação
 └── assets/
-    ├── capa-principal.jpg # Fotografia principal da capa
+    ├── capa-principal.jpg   # Fotografia principal da capa
     ├── capa-panoramica.jpg
-    ├── marca/             # Logotipos oficiais (branco, dourado e símbolo)
-    ├── veraneio/          # Casa Veraneio (830 m²)
-    ├── apartamento/       # Reforma Apartamento (87 m²)
-    ├── sede/              # Projeto Sede · Tianguá - CE (780 m²)
-    └── vicosa/            # Residência Viçosa · Ubajara - CE (410 m²)
+    ├── junior-mourao.jpg    # Retrato oficial do arquiteto na seção O Estúdio
+    ├── marca/               # Logotipos oficiais (branco, dourado e símbolo)
+    ├── veraneio/            # Casa Veraneio (830 m²)
+    ├── apartamento/         # Reforma Apartamento (87 m²)
+    ├── sede/                # Projeto Sede · Tianguá - CE (780 m²)
+    └── vicosa/              # Residência Viçosa · Ubajara - CE (410 m²)
 ```
 
 ## Como Publicar no GitHub Pages
 
-1. Extraia todos os arquivos desta pasta mantendo a subpasta `assets/` junto com o `index.html`.
-2. Faça o upload de todos os arquivos para o seu repositório no GitHub.
+1. Extraia todos os arquivos do pacote ZIP mantendo a subpasta `assets/` junto com o `index.html`.
+2. Envie todos os arquivos para a raiz do seu repositório no GitHub (`Add file → Upload files`).
 3. Acesse **Settings → Pages** no repositório, selecione a branch `main` e a pasta `/ (root)` e clique em **Save**.

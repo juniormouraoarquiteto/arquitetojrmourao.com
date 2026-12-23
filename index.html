@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Junior Mourão · Arquiteto e Urbanista</title>
   <meta name="description" content="Projetos residenciais e interiores concebidos a partir do seu desejo, trazendo luz natural, proporção estrutural e eficiência no desenho e nos materiais — do primeiro traço à entrega." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230d0d0d'/%3E%3Cpath d='M32 61V46C32 34 40 27 56 21L64 18V60C64 70 57 76 43 80L38 81.5V48C38 38 45 32 58 27L69 23V63C69 75 60 82 44 87' fill='none' stroke='%23c5a880' stroke-width='5.2' stroke-linecap='square'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M26 62V45C26 31 35 23 54 16L63 13V61C63 72 55 79 39 83L33 84.5V47C33 36 41 29 56 23L69 18V64C69 78 59 86 41 91' fill='none' stroke='%23c5a880' stroke-width='6.5' stroke-linecap='square'/%3E%3C/svg%3E" />
 
   <!-- Tipografia Google Fonts: Unbounded (Display Larga com acentuação completa) + Encode Sans Expanded + Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -219,6 +219,12 @@
       to { stroke-dashoffset: 0; }
     }
 
+    /* Caixa Alta Garantida no Carregamento e na Capa */
+    #arch-preloader,
+    #topo {
+      text-transform: uppercase;
+    }
+
     /* Revelação da Hero */
     .hero-clip {
       clip-path: inset(8% 8% 8% 8% round 24px);
@@ -281,7 +287,7 @@
         <path class="logo-stroke-anim" d="M26 62V45C26 31 35 23 54 16L63 13V61C63 72 55 79 39 83L33 84.5V47C33 36 41 29 56 23L69 18V64C69 78 59 86 41 91" stroke="#c5a880" stroke-width="4.5" stroke-linecap="square" />
       </svg>
       <div class="space-y-2">
-        <p class="font-wide text-[10px] tracking-[0.35em] text-gold uppercase">Junior Mourão · Arquiteto e Urbanista</p>
+        <p class="font-wide text-[10px] tracking-[0.35em] text-gold uppercase" style="text-transform: uppercase;">JUNIOR MOURÃO · ARQUITETO E URBANISTA</p>
         <div class="w-56 h-[1px] bg-white/10 mx-auto overflow-hidden">
           <div id="preloader-bar" class="h-full bg-gold w-0 transition-all duration-150"></div>
         </div>
@@ -366,28 +372,28 @@
     </div>
 
     <!-- Conteúdo da Capa -->
-    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-8 w-full">
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-8 w-full uppercase" style="text-transform: uppercase;">
       <div class="max-w-4xl space-y-6">
         <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full liquid-pill">
           <span class="w-2 h-2 rounded-full bg-gold"></span>
-          <span class="font-wide text-[10px] sm:text-xs tracking-[0.22em] text-sand uppercase">Arquitetura Contemporânea · Interiores · Urbanismo</span>
+          <span class="font-wide text-[10px] sm:text-xs tracking-[0.22em] text-sand uppercase">ARQUITETURA CONTEMPORÂNEA · INTERIORES · URBANISMO</span>
         </div>
 
-        <h1 class="font-akira text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.12] tracking-tight text-sand">
-          Projetos de valor para experiências memoráveis!
+        <h1 class="font-akira text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.12] tracking-tight text-sand uppercase" style="text-transform: uppercase;">
+          PROJETOS DE VALOR PARA EXPERIÊNCIAS MEMORÁVEIS!
         </h1>
 
-        <p class="text-base sm:text-lg text-white/80 max-w-2xl leading-relaxed font-light">
-          Projetos residenciais e interiores concebidos a partir do seu desejo, trazendo luz natural, proporção estrutural e eficiência no desenho e nos materiais — do primeiro traço à entrega.
+        <p class="text-sm sm:text-base text-white/85 max-w-2xl leading-relaxed font-normal tracking-[0.06em] uppercase" style="text-transform: uppercase;">
+          PROJETOS RESIDENCIAIS E INTERIORES CONCEBIDOS A PARTIR DO SEU DESEJO, TRAZENDO LUZ NATURAL, PROPORÇÃO ESTRUTURAL E EFICIÊNCIA NO DESENHO E NOS MATERIAIS — DO PRIMEIRO TRAÇO À ENTREGA.
         </p>
 
         <div class="pt-2 flex flex-wrap items-center gap-4">
           <a href="https://wa.me/5588993348819?text=Ol%C3%A1%20Junior!%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto." target="_blank" rel="noopener noreferrer" class="liquid-btn-gold px-7 py-4 rounded-2xl font-wide text-xs font-semibold tracking-[0.16em] uppercase inline-flex items-center gap-3">
-            <span>Quero meu projeto</span>
+            <span>QUERO MEU PROJETO</span>
             <i data-lucide="arrow-right" class="w-4 h-4"></i>
           </a>
           <a href="#projetos" class="liquid-pill px-7 py-4 rounded-2xl font-wide text-xs font-medium tracking-[0.16em] uppercase text-sand inline-flex items-center gap-3">
-            <span>Explorar portfólio</span>
+            <span>EXPLORAR PORTFÓLIO</span>
             <i data-lucide="layers" class="w-4 h-4 text-gold"></i>
           </a>
         </div>
@@ -414,19 +420,12 @@
         <!-- Coluna Compacta para Foto do Arquiteto -->
         <div class="lg:col-span-3 flex flex-col items-center lg:items-start reveal-up">
           <div class="w-full max-w-[230px] aspect-square rounded-3xl liquid-glass p-2 relative group">
-            <div id="architect-photo-box" class="w-full h-full rounded-2xl bg-charcoal/90 border border-white/10 overflow-hidden flex flex-col items-center justify-center text-center p-4 relative">
-              <img id="architect-photo-img" src="" alt="Junior Mourão · Arquiteto e Urbanista" class="hidden w-full h-full object-cover object-top" />
-              <div id="architect-photo-placeholder" class="flex flex-col items-center gap-2">
-                <div class="w-11 h-11 rounded-full liquid-pill flex items-center justify-center text-gold">
-                  <i data-lucide="user" class="w-5 h-5"></i>
-                </div>
-                <span class="font-wide text-[9px] tracking-[0.18em] text-white/65 uppercase">Sua Foto</span>
-                <span class="text-[11px] text-white/40 leading-tight">Clique abaixo para visualizar</span>
-              </div>
-              <label for="architect-photo-input" class="absolute bottom-2.5 inset-x-2.5 py-1.5 px-3 rounded-xl liquid-pill text-center font-wide text-[9px] tracking-[0.16em] uppercase text-sand cursor-pointer opacity-90 hover:opacity-100">
-                Carregar Foto
-              </label>
-              <input id="architect-photo-input" type="file" accept="image/*" class="hidden" />
+            <div class="w-full h-full rounded-2xl bg-charcoal/90 border border-white/10 overflow-hidden relative">
+              <img
+                src="assets/junior-mourao.jpg"
+                alt="Junior Mourão · Arquiteto e Urbanista"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
+              />
             </div>
           </div>
 
@@ -1126,24 +1125,6 @@
         }
       });
     });
-
-    // Carregamento local da Foto do Arquiteto
-    const photoInput = document.getElementById('architect-photo-input');
-    const photoImg = document.getElementById('architect-photo-img');
-    const photoPlaceholder = document.getElementById('architect-photo-placeholder');
-    if (photoInput && photoImg) {
-      photoInput.addEventListener('change', (e) => {
-        const file = e.target.files && e.target.files[0];
-        if (!file) return;
-        const reader = new FileReader();
-        reader.onload = (ev) => {
-          photoImg.src = ev.target.result;
-          photoImg.classList.remove('hidden');
-          if (photoPlaceholder) photoPlaceholder.classList.add('hidden');
-        };
-        reader.readAsDataURL(file);
-      });
-    }
 
     // Formulário de Briefing para WhatsApp
     const briefingForm = document.getElementById('briefing-form');
