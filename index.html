@@ -1,27 +1,16 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Junior Mourão · Arquiteto e Urbanista | Novo Portfólio em Construção</title>
-  <meta name="description" content="O novo portfólio digital de Junior Mourão, Arquiteto e Urbanista (CAU A261529-1), está em fase final de acabamento. Entre em contato diretamente pelo WhatsApp ou e-mail." />
+  <title>Junior Mourão · Arquiteto e Urbanista</title>
+  <meta name="description" content="Projetos residenciais e interiores concebidos a partir do seu desejo, trazendo luz natural, proporção estrutural e eficiência no desenho e nos materiais — do primeiro traço à entrega." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230d0d0d'/%3E%3Cpath d='M32 61V46C32 34 40 27 56 21L64 18V60C64 70 57 76 43 80L38 81.5V48C38 38 45 32 58 27L69 23V63C69 75 60 82 44 87' fill='none' stroke='%23c5a880' stroke-width='5.2' stroke-linecap='square'/%3E%3C/svg%3E" />
 
-  <!-- Open Graph / Compartilhamento -->
-  <meta property="og:title" content="Junior Mourão · Arquiteto e Urbanista" />
-  <meta property="og:description" content="Projetos de valor para experiências memoráveis! Novo portfólio digital em construção." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="site_2.webp" />
-
-  <!-- Favicon: Símbolo Geométrico Entrelaçado Dourado -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 130'%3E%3Cg fill='none' stroke='%23c5a880' stroke-width='7.5' stroke-linecap='butt' stroke-linejoin='miter'%3E%3Cpath d='M 20 82 V 62 C 20 40 33 27 56 19 L 69 14 V 74 C 69 94 56 105 34 111 L 34 64 C 34 48 45 38 64 32 L 83 26 V 84 C 83 105 69 118 47 125'/%3E%3C/g%3E%3C/svg%3E" />
-
-  <!-- Preload Imagem da Capa -->
-  <link rel="preload" as="image" href="site_2.webp" />
-
-  <!-- Google Fonts: Unbounded + Encode Sans Expanded + Plus Jakarta Sans -->
+  <!-- Tipografia Google Fonts: Unbounded (Display Larga com acentuação completa) + Encode Sans Expanded + Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Unbounded:wght@600;700;800;900&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -30,320 +19,1197 @@
       theme: {
         extend: {
           colors: {
-            obsidian: '#0d0d0d',
-            charcoal: '#141414',
-            champagne: '#c5a880',
-            champagneLight: '#dec49e',
-            bone: '#f4f1ea',
-            mist: '#9e9a93'
+            obsidian: '#0b0b0c',
+            charcoal: '#141416',
+            gold: '#c5a880',
+            goldLight: '#e2cba9',
+            sand: '#f4efe6',
           },
           fontFamily: {
             akira: ['"Unbounded"', '"Encode Sans Expanded"', 'sans-serif'],
-            display: ['"Encode Sans Expanded"', 'sans-serif'],
-            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+            wide: ['"Encode Sans Expanded"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
           }
         }
       }
-    };
+    }
   </script>
 
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <style>
+    :root {
+      --bg-obsidian: #0b0b0c;
+      --gold: #c5a880;
+      --gold-light: #e2cba9;
+    }
+
     * {
       box-sizing: border-box;
     }
 
-    html, body {
-      background-color: #0d0d0d;
-      color: #f4f1ea;
+    body {
+      background-color: var(--bg-obsidian);
+      color: #f4f2ee;
       font-family: 'Plus Jakarta Sans', sans-serif;
-      min-height: 100vh;
       overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
     }
 
-    .font-akira {
-      font-family: 'Unbounded', 'Encode Sans Expanded', sans-serif;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: -0.01em;
-    }
-
-    .font-wide {
-      font-family: 'Encode Sans Expanded', sans-serif;
-      letter-spacing: -0.02em;
-    }
-
-    .font-tech-label {
-      font-family: 'Encode Sans Expanded', sans-serif;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-    }
-
-    /* Grelha Arquitetônica Fixa */
+    /* Grade Arquitetônica de Fundo */
     .arch-grid-overlay {
       position: fixed;
       inset: 0;
       pointer-events: none;
-      z-index: 5;
+      z-index: 1;
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       max-width: 1440px;
       margin: 0 auto;
-      padding: 0 1.5rem;
+      border-left: 1px solid rgba(255, 255, 255, 0.03);
+      border-right: 1px solid rgba(255, 255, 255, 0.03);
+    }
+    .arch-grid-overlay > div {
+      border-right: 1px solid rgba(255, 255, 255, 0.03);
+    }
+    .arch-grid-overlay > div:last-child {
+      border-right: none;
     }
 
-    .arch-grid-col {
-      border-left: 1px solid rgba(197, 168, 128, 0.07);
-      height: 100%;
-    }
-
-    .arch-grid-col:last-child {
-      border-right: 1px solid rgba(197, 168, 128, 0.07);
-    }
-
-    /* Liquid Glass */
+    /* Sistema Liquid Glass */
     .liquid-glass {
       position: relative;
       background: linear-gradient(
         135deg,
-        rgba(32, 32, 32, 0.56) 0%,
-        rgba(14, 14, 14, 0.72) 55%,
-        rgba(28, 24, 19, 0.62) 100%
+        rgba(255, 255, 255, 0.075) 0%,
+        rgba(255, 255, 255, 0.025) 50%,
+        rgba(197, 168, 128, 0.04) 100%
       );
-      backdrop-filter: blur(28px) saturate(185%);
-      -webkit-backdrop-filter: blur(28px) saturate(185%);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.11);
       box-shadow:
-        inset 0 1px 0 0 rgba(255, 255, 255, 0.2),
-        inset 1px 0 0 0 rgba(197, 168, 128, 0.16),
-        0 28px 60px -18px rgba(0, 0, 0, 0.85);
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.22),
+        inset 0 -1px 0 0 rgba(255, 255, 255, 0.04),
+        0 20px 50px -15px rgba(0, 0, 0, 0.65);
       overflow: hidden;
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+                  border-color 0.4s ease,
+                  box-shadow 0.45s ease;
     }
 
     .liquid-glass::before {
       content: '';
       position: absolute;
       inset: 0;
-      pointer-events: none;
       background: radial-gradient(
-        420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
-        rgba(222, 196, 158, 0.18),
-        rgba(255, 255, 255, 0.03) 45%,
-        transparent 72%
+        520px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        rgba(226, 203, 169, 0.13),
+        transparent 60%
       );
       opacity: 0;
-      transition: opacity 0.35s ease;
+      transition: opacity 0.4s ease;
+      pointer-events: none;
+      z-index: 0;
     }
 
     .liquid-glass:hover::before {
       opacity: 1;
     }
 
+    .liquid-glass:hover {
+      border-color: rgba(197, 168, 128, 0.35);
+    }
+
+    .liquid-nav {
+      background: linear-gradient(
+        180deg,
+        rgba(14, 14, 16, 0.58) 0%,
+        rgba(14, 14, 16, 0.38) 100%
+      );
+      backdrop-filter: blur(20px) saturate(160%);
+      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow:
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.14),
+        0 10px 30px -10px rgba(0, 0, 0, 0.5);
+    }
+
     .liquid-pill {
-      background: linear-gradient(135deg, rgba(32, 32, 32, 0.6), rgba(16, 16, 16, 0.74));
-      backdrop-filter: blur(20px) saturate(185%);
-      -webkit-backdrop-filter: blur(20px) saturate(185%);
+      background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.08) 0%,
+        rgba(255, 255, 255, 0.02) 100%
+      );
+      backdrop-filter: blur(16px) saturate(160%);
+      -webkit-backdrop-filter: blur(16px) saturate(160%);
       border: 1px solid rgba(255, 255, 255, 0.12);
-      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.16);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.18);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .liquid-pill:hover, .liquid-pill.active {
+      border-color: rgba(197, 168, 128, 0.55);
+      background: linear-gradient(
+        135deg,
+        rgba(197, 168, 128, 0.22) 0%,
+        rgba(255, 255, 255, 0.05) 100%
+      );
+      color: #f4efe6;
     }
 
     .liquid-btn-gold {
-      background: linear-gradient(135deg, #dec49e 0%, #c5a880 55%, #b19165 100%);
+      background: linear-gradient(
+        135deg,
+        rgba(226, 203, 169, 0.92) 0%,
+        rgba(197, 168, 128, 0.88) 100%
+      );
+      color: #0b0b0c;
+      border: 1px solid rgba(255, 255, 255, 0.45);
       box-shadow:
-        inset 0 1px 0 0 rgba(255, 255, 255, 0.55),
-        0 14px 34px -6px rgba(197, 168, 128, 0.38);
-      transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.65),
+        0 12px 32px -8px rgba(197, 168, 128, 0.45);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .liquid-btn-gold:hover {
-      filter: brightness(1.06);
       transform: translateY(-2px);
       box-shadow:
-        inset 0 1px 0 0 rgba(255, 255, 255, 0.7),
-        0 18px 40px -6px rgba(197, 168, 128, 0.5);
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.8),
+        0 18px 38px -8px rgba(197, 168, 128, 0.6);
     }
 
-    /* Animação de Planta Baixa & Entrada */
-    .blueprint-trace {
-      stroke-dasharray: 2600;
-      stroke-dashoffset: 2600;
-      animation: drawBlueprint 2.2s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+    /* Preloader Arquitetônico */
+    #arch-preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      pointer-events: all;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
-    @keyframes drawBlueprint {
-      to {
-        stroke-dashoffset: 0;
-      }
+    .preloader-curtain {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50%;
+      background: #09090a;
+      transition: transform 1.15s cubic-bezier(0.77, 0, 0.175, 1);
     }
+    .preloader-curtain.left { left: 0; border-right: 1px solid rgba(197, 168, 128, 0.15); }
+    .preloader-curtain.right { right: 0; border-left: 1px solid rgba(197, 168, 128, 0.15); }
 
-    .bg-zoom-slow {
-      animation: slowBreathe 18s ease-in-out infinite alternate;
-    }
-
-    @keyframes slowBreathe {
-      from { transform: scale(1); }
-      to { transform: scale(1.06); }
-    }
-
-    .fade-up {
+    #arch-preloader.loaded .preloader-curtain.left { transform: translateX(-100%); }
+    #arch-preloader.loaded .preloader-curtain.right { transform: translateX(100%); }
+    #arch-preloader.loaded .preloader-core {
       opacity: 0;
-      transform: translateY(22px);
-      animation: fadeUpIn 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      transform: scale(0.95);
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+    #arch-preloader.done { display: none; }
+
+    .logo-stroke-anim {
+      stroke-dasharray: 420;
+      stroke-dashoffset: 420;
+      animation: drawLogo 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes drawLogo {
+      to { stroke-dashoffset: 0; }
     }
 
-    .delay-1 { animation-delay: 0.15s; }
-    .delay-2 { animation-delay: 0.3s; }
-
-    @keyframes fadeUpIn {
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+    /* Revelação da Hero */
+    .hero-clip {
+      clip-path: inset(8% 8% 8% 8% round 24px);
+      transform: scale(1.08);
+      transition: clip-path 1.4s cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 1.8s cubic-bezier(0.16, 1, 0.3, 1);
     }
+    body.site-ready .hero-clip {
+      clip-path: inset(0% 0% 0% 0% round 0px);
+      transform: scale(1);
+    }
+
+    /* Animação Reveal ao Scroll */
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-up.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Mira Magnética de Materialidade */
+    #material-reticle {
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: 60;
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.8);
+      transition: opacity 0.25s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    #material-reticle.visible {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    @media (hover: none) {
+      #material-reticle { display: none !important; }
+    }
+
+    /* Scrollbar refinada */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #0b0b0c; }
+    ::-webkit-scrollbar-thumb { background: rgba(197, 168, 128, 0.35); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(197, 168, 128, 0.65); }
   </style>
 </head>
-<body class="relative min-h-screen flex flex-col justify-between bg-obsidian text-bone">
+<body class="antialiased selection:bg-gold/30 selection:text-sand">
 
-  <!-- Imagem de Capa em Tela Cheia (site_2.webp) -->
-  <div class="fixed inset-0 z-0 overflow-hidden">
-    <img
-      src="site_2.webp"
-      alt="Residência contemporânea projetada por Junior Mourão · Arquiteto e Urbanista"
-      class="w-full h-full object-cover object-center bg-zoom-slow"
-    />
-    <!-- Camadas de Escurecimento Atmosférico para Contraste Editorial -->
-    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/70 to-obsidian/55"></div>
-    <div class="absolute inset-0 bg-obsidian/35"></div>
-
-    <!-- Moldura Técnica SVG -->
-    <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-45" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
-      <rect class="blueprint-trace" x="28" y="28" width="1384" height="844" rx="24" fill="none" stroke="#c5a880" stroke-opacity="0.3" stroke-width="1" />
-    </svg>
-  </div>
-
-  <!-- Grelha Arquitetônica de Fundo -->
-  <div class="arch-grid-overlay" aria-hidden="true">
-    <div class="arch-grid-col"></div>
-    <div class="arch-grid-col"></div>
-    <div class="arch-grid-col"></div>
-    <div class="arch-grid-col"></div>
-  </div>
-
-  <!-- Cabeçalho Minimalista com Marca Oficial -->
-  <header class="relative z-20 max-w-[1440px] w-full mx-auto px-6 lg:px-10 pt-6 sm:pt-8 flex flex-wrap items-center justify-between gap-4 fade-up">
-    <div class="flex items-center gap-3.5">
-      <div class="w-9 h-11 shrink-0 text-champagne">
-        <svg viewBox="0 0 100 130" class="w-full h-full" fill="none" aria-label="Símbolo Junior Mourão">
-          <path d="M 16 80 V 60 C 16 37 30 23 54 14 L 70 8 V 72 C 70 93 56 105 32 112" stroke="currentColor" stroke-width="8" stroke-linecap="butt" stroke-linejoin="miter" />
-          <path d="M 32 112 V 63 C 32 45 44 34 65 27 L 86 20 V 83 C 86 105 71 119 47 126" stroke="currentColor" stroke-width="8" stroke-linecap="butt" stroke-linejoin="miter" />
-        </svg>
-      </div>
-      <div class="flex flex-col">
-        <span class="font-wide font-normal text-base sm:text-lg tracking-[0.06em] text-champagne leading-none">
-          JUNIOR MOURÃO
-        </span>
-        <span class="font-sans font-light text-[8px] sm:text-[9px] tracking-[0.34em] text-champagne/85 mt-1.5 uppercase">
-          ARQUITETO E URBANISTA · CAU A261529-1
-        </span>
+  <!-- PRELOADER ARQUITETÔNICO -->
+  <div id="arch-preloader" aria-hidden="true">
+    <div class="preloader-curtain left"></div>
+    <div class="preloader-curtain right"></div>
+    <div class="preloader-core relative z-10 flex flex-col items-center gap-6 px-6 text-center">
+      <svg class="w-16 h-16" viewBox="0 0 100 100" fill="none">
+        <path class="logo-stroke-anim" d="M26 62V45C26 31 35 23 54 16L63 13V61C63 72 55 79 39 83L33 84.5V47C33 36 41 29 56 23L69 18V64C69 78 59 86 41 91" stroke="#c5a880" stroke-width="4.5" stroke-linecap="square" />
+      </svg>
+      <div class="space-y-2">
+        <p class="font-wide text-[10px] tracking-[0.35em] text-gold uppercase">Junior Mourão · Arquiteto e Urbanista</p>
+        <div class="w-56 h-[1px] bg-white/10 mx-auto overflow-hidden">
+          <div id="preloader-bar" class="h-full bg-gold w-0 transition-all duration-150"></div>
+        </div>
+        <p id="preloader-cota" class="font-wide text-[10px] tracking-[0.25em] text-white/50">COTA +0.00M · 0%</p>
       </div>
     </div>
+  </div>
 
-    <div class="liquid-pill px-4 py-2 rounded-full flex items-center gap-2.5">
-      <span class="relative flex h-2 w-2">
-        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-champagne opacity-75"></span>
-        <span class="relative inline-flex rounded-full h-2 w-2 bg-champagne"></span>
-      </span>
-      <span class="font-tech-label text-[9px] sm:text-[10px] text-champagne">OBRA DIGITAL EM ANDAMENTO</span>
+  <!-- GRADE ARQUITETÔNICA FIXA -->
+  <div class="arch-grid-overlay" aria-hidden="true">
+    <div></div><div></div><div></div><div></div>
+  </div>
+
+  <!-- MIRA MAGNÉTICA DE MATERIALIDADE (DESKTOP) -->
+  <div id="material-reticle" class="hidden md:flex items-center gap-2.5 px-4 py-2 rounded-full liquid-glass border-gold/40">
+    <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+    <span id="reticle-label" class="font-wide text-[10px] tracking-[0.18em] text-sand uppercase whitespace-nowrap">VER PROJETO</span>
+  </div>
+
+  <!-- RÉGUA LATERAL DE ELEVAÇÃO -->
+  <aside aria-label="Régua de elevação arquitetônica" class="hidden xl:flex fixed right-6 top-1/2 -translate-y-1/2 z-40 flex-col items-end gap-3">
+    <div class="liquid-glass rounded-2xl px-3.5 py-4 flex flex-col items-end gap-3 text-right">
+      <span id="elevation-readout" class="font-wide text-[10px] tracking-[0.2em] text-gold font-semibold">+0.00M</span>
+      <div class="w-10 h-[1px] bg-white/15"></div>
+      <nav class="flex flex-col items-end gap-2.5 text-[10px] font-wide tracking-[0.14em]">
+        <a href="#topo" data-cota="+0.00M" class="cota-link text-white/80 hover:text-gold transition-colors">00 · CAPA</a>
+        <a href="#sobre" data-cota="+3.50M" class="cota-link text-white/45 hover:text-gold transition-colors">01 · ESTÚDIO</a>
+        <a href="#projetos" data-cota="+7.00M" class="cota-link text-white/45 hover:text-gold transition-colors">02 · OBRAS</a>
+        <a href="#atuacao" data-cota="+10.50M" class="cota-link text-white/45 hover:text-gold transition-colors">03 · ESCOPO</a>
+        <a href="#faq" data-cota="+14.00M" class="cota-link text-white/45 hover:text-gold transition-colors">04 · FAQ</a>
+        <a href="#contato" data-cota="+17.50M" class="cota-link text-white/45 hover:text-gold transition-colors">05 · CONTATO</a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- BARRA DE NAVEGAÇÃO SUPERIOR -->
+  <header class="fixed top-4 inset-x-0 z-50 px-4 sm:px-8">
+    <div class="max-w-7xl mx-auto liquid-nav rounded-2xl px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+      <!-- MARCA 1/3 (NAVBAR) -->
+      <a href="#topo" class="flex items-center gap-3 group">
+        <div class="w-9 h-9 rounded-xl liquid-pill flex items-center justify-center border-gold/30 group-hover:border-gold transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+            <path d="M26 62V45C26 31 35 23 54 16L63 13V61C63 72 55 79 39 83L33 84.5V47C33 36 41 29 56 23L69 18V64C69 78 59 86 41 91" stroke="#c5a880" stroke-width="5.2" stroke-linecap="square" />
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="block font-wide text-xs sm:text-sm font-semibold tracking-[0.14em] text-sand">JUNIOR MOURÃO</span>
+          <span class="block font-wide text-[9px] tracking-[0.26em] text-gold/90 uppercase">Arquiteto e Urbanista</span>
+        </div>
+      </a>
+
+      <!-- LINKS DE NAVEGAÇÃO -->
+      <nav class="hidden lg:flex items-center gap-7 text-xs font-wide tracking-[0.14em] text-white/75">
+        <a href="#sobre" class="hover:text-gold transition-colors">O ESTÚDIO</a>
+        <a href="#projetos" class="hover:text-gold transition-colors">PORTFÓLIO</a>
+        <a href="#atuacao" class="hover:text-gold transition-colors">ATUAÇÃO</a>
+        <a href="#faq" class="hover:text-gold transition-colors">FAQ</a>
+        <a href="#contato" class="hover:text-gold transition-colors">CONTATO</a>
+      </nav>
+
+      <!-- CTA WHATSAPP -->
+      <div class="flex items-center gap-2.5">
+        <a href="https://wa.me/5588993348819?text=Ol%C3%A1%20Junior!%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20de%20arquitetura." target="_blank" rel="noopener noreferrer" class="liquid-btn-gold px-4 py-2 rounded-xl font-wide text-[10px] sm:text-xs font-semibold tracking-[0.14em] uppercase flex items-center gap-2">
+          <span>Iniciar Projeto</span>
+          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
     </div>
   </header>
 
-  <!-- Cartão Central de Em Construção (Liquid Glass) -->
-  <main class="relative z-20 max-w-[1440px] w-full mx-auto px-6 lg:px-10 my-10">
-    <div class="max-w-4xl mx-auto liquid-glass rounded-3xl p-7 sm:p-12 lg:p-14 fade-up delay-1">
-      <!-- Linha Técnica Superior -->
-      <div class="flex flex-wrap items-center justify-between gap-3 pb-5 mb-7 border-b border-champagne/20">
-        <span class="font-tech-label text-[10px] sm:text-[11px] text-champagne">PRANCHA 00 · LANÇAMENTO EM BREVE</span>
-        <span class="font-tech-label text-[10px] text-mist">TIANGUÁ · CE · +0.00M</span>
-      </div>
+  <!-- CAPA PRINCIPAL (HERO) -->
+  <section id="topo" class="relative min-h-screen flex items-end pb-14 sm:pb-20 pt-32 overflow-hidden">
+    <!-- Imagem Principal de Capa -->
+    <div class="absolute inset-0 z-0">
+      <img
+        src="assets/capa-principal.jpg"
+        alt="Casa Veraneio · Projeto Arquitetônico por Junior Mourão"
+        class="w-full h-full object-cover object-center hero-clip"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/55 to-obsidian/30"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-obsidian/85 via-obsidian/35 to-transparent"></div>
+    </div>
 
-      <!-- Título Principal -->
-      <h1 class="font-akira text-2xl sm:text-4xl lg:text-[2.75rem] text-bone leading-[1.12]">
-        Nosso novo site está <span class="text-champagne">em construção.</span>
-      </h1>
-
-      <p class="mt-5 text-bone/85 text-base sm:text-lg font-light leading-relaxed max-w-2xl">
-        Estamos finalizando os detalhes técnicos do nosso novo portfólio digital para apresentar projetos residenciais, interiores e obras executadas com a mesma precisão do nosso traço.
-      </p>
-
-      <!-- Barra de Evolução da Obra Digital -->
-      <div class="mt-8 p-5 rounded-2xl liquid-pill">
-        <div class="flex items-center justify-between mb-2.5">
-          <span class="font-tech-label text-[9px] sm:text-[10px] text-mist">ETAPA ATUAL · ACABAMENTO & CURADORIA</span>
-          <span class="font-akira text-xs sm:text-sm text-champagne">85%</span>
+    <!-- Conteúdo da Capa -->
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-8 w-full">
+      <div class="max-w-4xl space-y-6">
+        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full liquid-pill">
+          <span class="w-2 h-2 rounded-full bg-gold"></span>
+          <span class="font-wide text-[10px] sm:text-xs tracking-[0.22em] text-sand uppercase">Arquitetura Contemporânea · Interiores · Urbanismo</span>
         </div>
-        <div class="w-full h-1.5 bg-obsidian/80 rounded-full overflow-hidden border border-champagne/15">
-          <div class="h-full w-[85%] bg-gradient-to-r from-champagne/70 via-champagne to-champagneLight rounded-full"></div>
+
+        <h1 class="font-akira text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.12] tracking-tight text-sand">
+          Projetos de valor para experiências memoráveis!
+        </h1>
+
+        <p class="text-base sm:text-lg text-white/80 max-w-2xl leading-relaxed font-light">
+          Projetos residenciais e interiores concebidos a partir do seu desejo, trazendo luz natural, proporção estrutural e eficiência no desenho e nos materiais — do primeiro traço à entrega.
+        </p>
+
+        <div class="pt-2 flex flex-wrap items-center gap-4">
+          <a href="https://wa.me/5588993348819?text=Ol%C3%A1%20Junior!%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto." target="_blank" rel="noopener noreferrer" class="liquid-btn-gold px-7 py-4 rounded-2xl font-wide text-xs font-semibold tracking-[0.16em] uppercase inline-flex items-center gap-3">
+            <span>Quero meu projeto</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#projetos" class="liquid-pill px-7 py-4 rounded-2xl font-wide text-xs font-medium tracking-[0.16em] uppercase text-sand inline-flex items-center gap-3">
+            <span>Explorar portfólio</span>
+            <i data-lucide="layers" class="w-4 h-4 text-gold"></i>
+          </a>
         </div>
-      </div>
-
-      <!-- Botões de Atendimento Imediato -->
-      <div class="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-        <a
-          href="https://wa.me/5588993348819?text=Ol%C3%A1%20Junior%20Mour%C3%A3o!%20Vi%20a%20p%C3%A1gina%20do%20site%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl liquid-btn-gold text-obsidian font-wide font-semibold text-xs sm:text-sm"
-        >
-          <i data-lucide="message-circle" class="w-4 h-4"></i>
-          <span>Falar no WhatsApp · (88) 99334-8819</span>
-          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-        </a>
-
-        <a
-          href="mailto:juniormouraoarq@gmail.com"
-          class="inline-flex items-center justify-center gap-3 px-6 py-4 rounded-2xl liquid-pill text-bone hover:text-champagne font-wide font-medium text-xs sm:text-sm transition-colors"
-        >
-          <i data-lucide="mail" class="w-4 h-4 text-champagne"></i>
-          <span>juniormouraoarq@gmail.com</span>
-        </a>
-      </div>
-
-      <!-- Endereço do Escritório -->
-      <div class="mt-8 pt-6 border-t border-champagne/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-mist">
-        <div class="flex items-center gap-2.5">
-          <i data-lucide="map-pin" class="w-4 h-4 text-champagne shrink-0"></i>
-          <span>Tianguá-CE</span>
-        </div>
-        <span class="font-tech-label text-[9px] text-champagne/80">ATENDIMENTO PRESENCIAL & ONLINE</span>
       </div>
     </div>
-  </main>
+  </section>
 
-  <!-- Rodapé Discreto -->
-  <footer class="relative z-20 max-w-[1440px] w-full mx-auto px-6 lg:px-10 pb-6 sm:pb-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-mist/80 fade-up delay-2">
-    <p>© <span id="year-now">2026</span> Junior Mourão · Arquiteto e Urbanista. Todos os direitos reservados.</p>
-    <p class="font-tech-label text-[9px] text-champagne/80">PROJETOS DE VALOR PARA EXPERIÊNCIAS MEMORÁVEIS</p>
+  <!-- 01 · O ESTÚDIO -->
+  <section id="sobre" class="relative z-10 py-24 sm:py-32 border-t border-white/5">
+    <!-- MARCA 2/3 (MARCA D'ÁGUA INSTITUCIONAL) -->
+    <div class="pointer-events-none absolute right-6 top-16 opacity-[0.035] hidden lg:block" aria-hidden="true">
+      <svg class="w-96 h-96" viewBox="0 0 100 100" fill="none">
+        <path d="M26 62V45C26 31 35 23 54 16L63 13V61C63 72 55 79 39 83L33 84.5V47C33 36 41 29 56 23L69 18V64C69 78 59 86 41 91" stroke="#c5a880" stroke-width="4" stroke-linecap="square" />
+      </svg>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <div class="flex items-center gap-3 mb-10 reveal-up">
+        <span class="font-wide text-xs tracking-[0.25em] text-gold uppercase">01 · O Estúdio</span>
+        <div class="h-[1px] w-16 bg-gold/40"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <!-- Coluna Compacta para Foto do Arquiteto -->
+        <div class="lg:col-span-3 flex flex-col items-center lg:items-start reveal-up">
+          <div class="w-full max-w-[230px] aspect-square rounded-3xl liquid-glass p-2 relative group">
+            <div id="architect-photo-box" class="w-full h-full rounded-2xl bg-charcoal/90 border border-white/10 overflow-hidden flex flex-col items-center justify-center text-center p-4 relative">
+              <img id="architect-photo-img" src="" alt="Junior Mourão · Arquiteto e Urbanista" class="hidden w-full h-full object-cover object-top" />
+              <div id="architect-photo-placeholder" class="flex flex-col items-center gap-2">
+                <div class="w-11 h-11 rounded-full liquid-pill flex items-center justify-center text-gold">
+                  <i data-lucide="user" class="w-5 h-5"></i>
+                </div>
+                <span class="font-wide text-[9px] tracking-[0.18em] text-white/65 uppercase">Sua Foto</span>
+                <span class="text-[11px] text-white/40 leading-tight">Clique abaixo para visualizar</span>
+              </div>
+              <label for="architect-photo-input" class="absolute bottom-2.5 inset-x-2.5 py-1.5 px-3 rounded-xl liquid-pill text-center font-wide text-[9px] tracking-[0.16em] uppercase text-sand cursor-pointer opacity-90 hover:opacity-100">
+                Carregar Foto
+              </label>
+              <input id="architect-photo-input" type="file" accept="image/*" class="hidden" />
+            </div>
+          </div>
+
+          <div class="mt-4 text-center lg:text-left">
+            <h3 class="font-wide text-sm font-semibold tracking-[0.12em] text-sand uppercase">Junior Mourão</h3>
+            <p class="font-wide text-[10px] tracking-[0.2em] text-gold uppercase mt-0.5">Arquiteto e Urbanista</p>
+            <p class="font-wide text-[10px] tracking-[0.22em] text-white/55 uppercase mt-1">CAU A261529-1</p>
+          </div>
+        </div>
+
+        <!-- Coluna de Texto Técnico e Criativo + Métricas -->
+        <div class="lg:col-span-9 space-y-8 reveal-up">
+          <div class="space-y-5">
+            <h2 class="font-akira text-2xl sm:text-4xl font-extrabold text-sand leading-tight">
+              O lado técnico e criativo
+            </h2>
+            <p class="text-base sm:text-lg text-white/80 leading-relaxed font-light">
+              Acredito que a verdadeira sofisticação reside na clareza, no desenho feito manualmente pensando nos fluxos, na ventilação cruzada e no encontro preciso entre o fixo, natural e o projetado.
+            </p>
+            <p class="text-base sm:text-lg text-white/75 leading-relaxed font-light">
+              Mais do que desenhar fachadas ou ambientes internos, acompanho a viabilidade construtiva e a execução em obra para garantir que a atmosfera projetada permaneça intacta no espaço construído.
+            </p>
+          </div>
+
+          <!-- Barra de Métricas em Liquid Glass -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
+            <div class="liquid-glass rounded-2xl p-5">
+              <span class="block font-akira text-2xl sm:text-3xl font-extrabold text-gold">+85</span>
+              <span class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mt-2">Projetos Desenvolvidos</span>
+            </div>
+            <div class="liquid-glass rounded-2xl p-5">
+              <span class="block font-akira text-2xl sm:text-3xl font-extrabold text-gold">+1500m²</span>
+              <span class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mt-2">Área Projetada</span>
+            </div>
+            <div class="liquid-glass rounded-2xl p-5">
+              <span class="block font-akira text-2xl sm:text-3xl font-extrabold text-gold">+7</span>
+              <span class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mt-2">Anos de Atuação</span>
+            </div>
+            <div class="liquid-glass rounded-2xl p-5">
+              <span class="block font-akira text-2xl sm:text-3xl font-extrabold text-gold">+10</span>
+              <span class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mt-2">Cidades Atendidas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · PORTFÓLIO SELECIONADO -->
+  <section id="projetos" class="relative z-10 py-24 sm:py-32 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-up">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <span class="font-wide text-xs tracking-[0.25em] text-gold uppercase">02 · Portfólio Selecionado</span>
+            <div class="h-[1px] w-16 bg-gold/40"></div>
+          </div>
+          <h2 class="font-akira text-2xl sm:text-4xl font-extrabold text-sand">
+            Obras & Estudos Autorais
+          </h2>
+        </div>
+
+        <!-- Filtros de Categoria -->
+        <div class="flex flex-wrap gap-2" id="portfolio-filters">
+          <button type="button" data-filter="all" class="filter-btn liquid-pill active px-4 py-2 rounded-xl font-wide text-[10px] tracking-[0.16em] uppercase text-sand">Todos</button>
+          <button type="button" data-filter="residencial" class="filter-btn liquid-pill px-4 py-2 rounded-xl font-wide text-[10px] tracking-[0.16em] uppercase text-white/70">Residencial</button>
+          <button type="button" data-filter="interiores" class="filter-btn liquid-pill px-4 py-2 rounded-xl font-wide text-[10px] tracking-[0.16em] uppercase text-white/70">Interiores</button>
+          <button type="button" data-filter="comercial" class="filter-btn liquid-pill px-4 py-2 rounded-xl font-wide text-[10px] tracking-[0.16em] uppercase text-white/70">Comercial</button>
+        </div>
+      </div>
+
+      <!-- Grade de Projetos -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8"></div>
+    </div>
+  </section>
+
+  <!-- 03 · ESCOPO DE ATUAÇÃO -->
+  <section id="atuacao" class="relative z-10 py-24 sm:py-32 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <div class="max-w-3xl mb-14 reveal-up">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="font-wide text-xs tracking-[0.25em] text-gold uppercase">03 · Escopo de Atuação</span>
+          <div class="h-[1px] w-16 bg-gold/40"></div>
+        </div>
+        <h2 class="font-akira text-2xl sm:text-4xl font-extrabold text-sand">
+          Da concepção à entrega da chave
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="liquid-glass rounded-3xl p-8 space-y-4 reveal-up">
+          <div class="flex items-center justify-between">
+            <span class="font-wide text-xs tracking-[0.22em] text-gold">01 / ARQUITETURA</span>
+            <span class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 font-wide text-[9px] tracking-[0.18em] text-gold uppercase">Orçamento Total</span>
+          </div>
+          <h3 class="font-akira text-lg sm:text-xl font-bold text-sand">Projeto Arquitetônico Completo</h3>
+          <p class="text-sm sm:text-base text-white/75 leading-relaxed font-light">
+            Estudo de implantação, insolação, ventilação cruzada, volumetria 3D realista, projeto legal e pranchas executivas completas com planejamento de custos e orçamento total da obra.
+          </p>
+        </article>
+
+        <article class="liquid-glass rounded-3xl p-8 space-y-4 reveal-up">
+          <div class="flex items-center justify-between">
+            <span class="font-wide text-xs tracking-[0.22em] text-gold">02 / INTERIORES</span>
+            <span class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 font-wide text-[9px] tracking-[0.18em] text-gold uppercase">Orçamento Total</span>
+          </div>
+          <h3 class="font-akira text-lg sm:text-xl font-bold text-sand">Arquitetura de Interiores & Marcenaria</h3>
+          <p class="text-sm sm:text-base text-white/75 leading-relaxed font-light">
+            Detalhamento sob medida de marcenaria, paginação de revestimentos, projeto luminotécnico cênico, especificação de mobiliário e levantamento completo com orçamento total.
+          </p>
+        </article>
+
+        <article class="liquid-glass rounded-3xl p-8 space-y-4 reveal-up">
+          <div class="flex items-center justify-between">
+            <span class="font-wide text-xs tracking-[0.22em] text-gold">03 / CORPORATIVO</span>
+            <span class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 font-wide text-[9px] tracking-[0.18em] text-gold uppercase">Orçamento Total</span>
+          </div>
+          <h3 class="font-akira text-lg sm:text-xl font-bold text-sand">Projetos Comerciais & Sedes Empresariais</h3>
+          <p class="text-sm sm:text-base text-white/75 leading-relaxed font-light">
+            Estudo de fluxos operacionais, setorização de equipes, acústica, identidade espacial de marca e viabilidade técnica com previsão e orçamento total de implantação.
+          </p>
+        </article>
+
+        <article class="liquid-glass rounded-3xl p-8 space-y-4 reveal-up">
+          <div class="flex items-center justify-between">
+            <span class="font-wide text-xs tracking-[0.22em] text-gold">04 / EXECUÇÃO</span>
+            <span class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 font-wide text-[9px] tracking-[0.18em] text-gold uppercase">Orçamento Total</span>
+          </div>
+          <h3 class="font-akira text-lg sm:text-xl font-bold text-sand">Acompanhamento Técnico & Gestão de Obra</h3>
+          <p class="text-sm sm:text-base text-white/75 leading-relaxed font-light">
+            Visitas técnicas periódicas, compatibilização de projetos complementares, alinhamento direto com fornecedores e controle rigoroso do cronograma e orçamento total.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 · FAQ - PERGUNTAS FREQUENTES -->
+  <section id="faq" class="relative z-10 py-24 sm:py-32 border-t border-white/5">
+    <div class="max-w-4xl mx-auto px-4 sm:px-8">
+      <div class="mb-12 reveal-up">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="font-wide text-xs tracking-[0.25em] text-gold uppercase">04 · FAQ</span>
+          <div class="h-[1px] w-16 bg-gold/40"></div>
+        </div>
+        <h2 class="font-akira text-2xl sm:text-4xl font-extrabold text-sand">
+          Perguntas Frequentes
+        </h2>
+      </div>
+
+      <div class="space-y-4" id="faq-list">
+        <div class="liquid-glass rounded-2xl overflow-hidden reveal-up">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+            <span class="font-wide text-xs sm:text-sm font-semibold tracking-[0.06em] text-sand">Como funciona o processo de projeto?</span>
+            <i data-lucide="plus" class="w-4 h-4 text-gold shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-6 text-sm sm:text-base text-white/75 leading-relaxed font-light border-t border-white/5 pt-4">
+            Começamos com uma reunião de briefing para entender sua rotina, desejos e orçamento. Em seguida, desenvolvemos o estudo preliminar com maquete eletrônica 3D realista, evoluímos para o anteprojeto e finalizamos com o projeto executivo detalhado pronto para execução em obra.
+          </div>
+        </div>
+
+        <div class="liquid-glass rounded-2xl overflow-hidden reveal-up">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+            <span class="font-wide text-xs sm:text-sm font-semibold tracking-[0.06em] text-sand">Vocês atendem fora da minha cidade ou região?</span>
+            <i data-lucide="plus" class="w-4 h-4 text-gold shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-6 text-sm sm:text-base text-white/75 leading-relaxed font-light border-t border-white/5 pt-4">
+            Sim. Além do atendimento presencial na região da Serra da Ibiapaba e Ceará, realizamos projetos 100% online para todo o Brasil com reuniões em vídeo, pranchas técnicas completas e listas detalhadas de materiais e fornecedores.
+          </div>
+        </div>
+
+        <div class="liquid-glass rounded-2xl overflow-hidden reveal-up">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+            <span class="font-wide text-xs sm:text-sm font-semibold tracking-[0.06em] text-sand">Quanto custa um projeto de arquitetura ou interiores?</span>
+            <i data-lucide="plus" class="w-4 h-4 text-gold shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-6 text-sm sm:text-base text-white/75 leading-relaxed font-light border-t border-white/5 pt-4">
+            O investimento varia conforme a metragem, a complexidade técnica e o nível de detalhamento (arquitetônico completo, reforma comercial, interiores ou acompanhamento). Após uma conversa inicial rápida, enviamos uma proposta personalizada e transparente.
+          </div>
+        </div>
+
+        <div class="liquid-glass rounded-2xl overflow-hidden reveal-up">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+            <span class="font-wide text-xs sm:text-sm font-semibold tracking-[0.06em] text-sand">Qual é o prazo médio de entrega de um projeto?</span>
+            <i data-lucide="plus" class="w-4 h-4 text-gold shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-6 text-sm sm:text-base text-white/75 leading-relaxed font-light border-t border-white/5 pt-4">
+            Projetos de interiores costumam levar de 30 a 45 dias, enquanto projetos arquitetônicos completos variam de 45 a 75 dias, dependendo das aprovações em cada etapa.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 · INICIE UMA CONVERSA -->
+  <section id="contato" class="relative z-10 py-24 sm:py-32 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <!-- Dados de Contato -->
+        <div class="lg:col-span-5 space-y-6 reveal-up">
+          <div class="flex items-center gap-3">
+            <span class="font-wide text-xs tracking-[0.25em] text-gold uppercase">05 · Inicie uma Conversa</span>
+            <div class="h-[1px] w-16 bg-gold/40"></div>
+          </div>
+
+          <h2 class="font-akira text-2xl sm:text-4xl font-extrabold text-sand leading-tight">
+            Vamos tirar o seu projeto do papel?
+          </h2>
+
+          <p class="text-white/75 font-light leading-relaxed">
+            Envie os detalhes iniciais do seu terreno, imóvel ou reforma. Retornamos com uma proposta clara e alinhada aos objetivos da sua obra.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <a href="https://wa.me/5588993348819" target="_blank" rel="noopener noreferrer" class="liquid-glass rounded-2xl p-5 flex items-center gap-4 group">
+              <div class="w-11 h-11 rounded-xl liquid-pill flex items-center justify-center text-gold shrink-0">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <span class="block font-wide text-[9px] tracking-[0.2em] text-gold uppercase">WhatsApp Direto</span>
+                <span class="block text-sm sm:text-base text-sand font-medium mt-0.5 group-hover:text-gold transition-colors">(88) 99334-8819</span>
+              </div>
+            </a>
+
+            <a href="mailto:juniormouraoarq@gmail.com" class="liquid-glass rounded-2xl p-5 flex items-center gap-4 group">
+              <div class="w-11 h-11 rounded-xl liquid-pill flex items-center justify-center text-gold shrink-0">
+                <i data-lucide="mail" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <span class="block font-wide text-[9px] tracking-[0.2em] text-gold uppercase">E-mail Oficial</span>
+                <span class="block text-sm sm:text-base text-sand font-medium mt-0.5 group-hover:text-gold transition-colors">juniormouraoarq@gmail.com</span>
+              </div>
+            </a>
+
+            <div class="liquid-glass rounded-2xl p-5 flex items-center gap-4">
+              <div class="w-11 h-11 rounded-xl liquid-pill flex items-center justify-center text-gold shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <span class="block font-wide text-[9px] tracking-[0.2em] text-gold uppercase">Escritório</span>
+                <span class="block text-sm text-sand/90 mt-0.5">Rua Alberto Gomes Nogueira, 19 · Escritório Home Office · Tianguá - CE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulário de Briefing -->
+        <div class="lg:col-span-7 reveal-up">
+          <form id="briefing-form" class="liquid-glass rounded-3xl p-6 sm:p-10 space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">Seu Nome</label>
+                <input type="text" id="form-nome" required placeholder="Ex: Maria Clara" class="w-full px-4 py-3.5 rounded-xl bg-white/[0.04] border border-white/10 text-sand placeholder:text-white/30 focus:outline-none focus:border-gold transition-colors text-sm" />
+              </div>
+              <div>
+                <label class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">WhatsApp / Telefone</label>
+                <input type="tel" id="form-telefone" required placeholder="(88) 99999-9999" class="w-full px-4 py-3.5 rounded-xl bg-white/[0.04] border border-white/10 text-sand placeholder:text-white/30 focus:outline-none focus:border-gold transition-colors text-sm" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">Tipo de Projeto</label>
+                <select id="form-tipo" class="w-full px-4 py-3.5 rounded-xl bg-charcoal border border-white/10 text-sand focus:outline-none focus:border-gold transition-colors text-sm">
+                  <option value="Projeto Arquitetônico Residencial">Projeto Arquitetônico Residencial</option>
+                  <option value="Arquitetura de Interiores & Reforma">Arquitetura de Interiores & Reforma</option>
+                  <option value="Projeto Comercial / Corporativo">Projeto Comercial / Corporativo</option>
+                  <option value="Acompanhamento de Obra">Acompanhamento de Obra</option>
+                </select>
+              </div>
+              <div>
+                <label class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">Cidade e Metragem Estimada</label>
+                <input type="text" id="form-local" placeholder="Ex: Tianguá - CE · 240 m²" class="w-full px-4 py-3.5 rounded-xl bg-white/[0.04] border border-white/10 text-sand placeholder:text-white/30 focus:outline-none focus:border-gold transition-colors text-sm" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">Conte um pouco sobre o seu desejo</label>
+              <textarea id="form-mensagem" rows="4" placeholder="Descreva suas ideias, prazo desejado ou necessidades da família/empresa..." class="w-full px-4 py-3.5 rounded-xl bg-white/[0.04] border border-white/10 text-sand placeholder:text-white/30 focus:outline-none focus:border-gold transition-colors text-sm"></textarea>
+            </div>
+
+            <button type="submit" class="w-full liquid-btn-gold py-4 rounded-2xl font-wide text-xs font-semibold tracking-[0.18em] uppercase flex items-center justify-center gap-3">
+              <span>Enviar Briefing pelo WhatsApp</span>
+              <i data-lucide="send" class="w-4 h-4"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ COM ASSINATURA REDUZIDA EM 50% (MARCA 3/3) -->
+  <footer class="relative z-10 border-t border-white/10 py-12 bg-black/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <!-- Assinatura Horizontal Compacta (50% menor) -->
+      <div class="flex items-center gap-3">
+        <svg class="w-6 h-6 shrink-0" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+          <path d="M26 62V45C26 31 35 23 54 16L63 13V61C63 72 55 79 39 83L33 84.5V47C33 36 41 29 56 23L69 18V64C69 78 59 86 41 91" stroke="#c5a880" stroke-width="5.5" stroke-linecap="square" />
+        </svg>
+        <div class="leading-none">
+          <span class="block font-wide text-[11px] font-semibold tracking-[0.16em] text-sand uppercase">JUNIOR MOURÃO</span>
+          <span class="block font-wide text-[7px] tracking-[0.28em] text-gold uppercase mt-1">ARQUITETO E URBANISTA · CAU A261529-1</span>
+        </div>
+      </div>
+
+      <p class="text-xs text-white/45 text-center sm:text-right">
+        © 2026 Junior Mourão Arquitetura. Todos os direitos reservados.
+      </p>
+    </div>
   </footer>
 
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="https://wa.me/5588993348819?text=Ol%C3%A1%20Junior!%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp" class="fixed bottom-6 right-6 z-40 liquid-glass px-4 py-3.5 rounded-full flex items-center gap-2.5 border-gold/40 hover:scale-105 transition-transform">
+    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+    <span class="font-wide text-[10px] tracking-[0.16em] text-sand uppercase hidden sm:inline">WhatsApp</span>
+    <i data-lucide="message-circle" class="w-4 h-4 text-gold"></i>
+  </a>
+
+  <!-- MODAL INTERATIVO DE PROJETO -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-xl">
+    <div class="liquid-glass rounded-3xl max-w-5xl w-full max-h-[92vh] overflow-y-auto p-5 sm:p-8 relative">
+      <button type="button" id="close-modal" aria-label="Fechar detalhes do projeto" class="sticky top-0 float-right z-20 w-10 h-10 rounded-full liquid-pill flex items-center justify-center text-sand hover:text-gold">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="space-y-6 clear-both">
+        <div class="flex flex-wrap items-center gap-3">
+          <span id="modal-category" class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 font-wide text-[10px] tracking-[0.18em] text-gold uppercase"></span>
+          <span id="modal-location" class="font-wide text-[10px] tracking-[0.18em] text-white/60 uppercase"></span>
+          <span id="modal-area" class="font-wide text-[10px] tracking-[0.18em] text-gold uppercase"></span>
+        </div>
+
+        <h3 id="modal-title" class="font-akira text-2xl sm:text-3xl font-extrabold text-sand"></h3>
+
+        <!-- Visualizador Principal da Galeria -->
+        <div class="relative rounded-2xl overflow-hidden bg-black/60 border border-white/10 aspect-[16/10]">
+          <img id="modal-main-img" src="" alt="" class="w-full h-full object-cover transition-opacity duration-300" />
+          <div id="modal-img-caption" class="absolute bottom-3 left-3 px-3.5 py-1.5 rounded-full liquid-glass font-wide text-[9px] tracking-[0.16em] text-sand uppercase"></div>
+        </div>
+
+        <!-- Miniaturas da Galeria -->
+        <div id="modal-thumbs" class="grid grid-cols-4 sm:grid-cols-7 gap-2.5"></div>
+
+        <!-- Descrição & Materiais -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2">
+          <div class="lg:col-span-8 space-y-3">
+            <h4 class="font-wide text-xs tracking-[0.2em] text-gold uppercase">Conceito & Especificação Técnica</h4>
+            <p id="modal-description" class="text-sm sm:text-base text-white/80 leading-relaxed font-light"></p>
+          </div>
+          <div class="lg:col-span-4">
+            <div class="liquid-glass rounded-2xl p-5 space-y-3">
+              <h4 class="font-wide text-[10px] tracking-[0.2em] text-gold uppercase">Materiais & Destaques</h4>
+              <ul id="modal-materials" class="space-y-2 text-xs text-white/80 font-light"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script>
-    document.addEventListener('DOMContentLoaded', () => {
+    // Dados completos do portfólio com caminhos relativos limpos para GitHub
+    const projectsData = [
+      {
+        id: 'casa-veraneio',
+        title: 'Casa Veraneio',
+        category: 'residencial',
+        categoryLabel: 'Residencial · Lazer',
+        location: 'Litoral · CE',
+        area: '830 m²',
+        materialTag: 'PEDRA NATURAL & CUMARU · 830M²',
+        cover: 'assets/veraneio/01-piscina-capa.jpg',
+        description: 'Residência de veraneio com 830 m² implantada em diálogo direto com a paisagem costeira e o espelho d’água. O partido arquitetônico combina volumes puros em concreto, pórticos revestidos em pedra natural rústica, brises verticais em madeira cumaru que filtram a insolação poente e uma pérgola gourmet com abertura zenital circular que abraça a árvore existente.',
+        materials: [
+          'Piscina de borda infinita com revestimento escuro',
+          'Brises pivotantes e forro em madeira cumaru',
+          'Alvenaria estrutural revestida em pedra natural',
+          'Pérgola gourmet com óculo circular integrado',
+          'Porcelanato acetinado antiderrapante no solário'
+        ],
+        gallery: [
+          { src: 'assets/veraneio/01-piscina-capa.jpg', caption: 'Vista Geral · Piscina & Área Social' },
+          { src: 'assets/veraneio/02-fachada-praia.jpg', caption: 'Volumetria Principal & Varanda Superior' },
+          { src: 'assets/veraneio/03-gourmet-arvore.jpg', caption: 'Espaço Gourmet & Pérgola com Árvore' },
+          { src: 'assets/veraneio/04-varanda-brises.jpg', caption: 'Circulação Coberta & Brises de Madeira' },
+          { src: 'assets/veraneio/05-acesso-garagem.jpg', caption: 'Acesso Principal & Garagem Coberta' }
+        ]
+      },
+      {
+        id: 'reforma-apartamento',
+        title: 'Reforma Apartamento',
+        category: 'interiores',
+        categoryLabel: 'Interiores · Reforma',
+        location: 'Ceará',
+        area: '87 m²',
+        materialTag: 'PEDRA NATURAL & SERRALHERIA · 87M²',
+        cover: 'assets/apartamento/01-coluna-pedra-capa.jpg',
+        description: 'Reforma completa de interiores em apartamento de 87 m² marcada pela integração total entre sala de estar, jantar e cozinha gourmet. O pilar estrutural existente foi transformado no protagonista do espaço através do revestimento em pedra natural rústica em mosaico telado, dialogando com o teto em cimento queimado, estantes suspensas em serralheria preto fosco, marcenaria em madeira freijó, vidro fumê e revestimento tipo tijolinho preto brilhante na cozinha.',
+        materials: [
+          'Pilar e bancada em pedra natural mosaico telado',
+          'Teto com textura de cimento queimado',
+          'Serralheria metálica preto fosco e vidro fumê',
+          'Marcenaria em freijó natural e granito escuro',
+          'Tijolinho cerâmico preto brilhante e porcelanato cinza'
+        ],
+        gallery: [
+          { src: 'assets/apartamento/01-coluna-pedra-capa.jpg', caption: 'Coluna de Pedra Natural & Integração Total' },
+          { src: 'assets/apartamento/02-sala-jantar-estar.jpg', caption: 'Sala de Jantar & Estar Integrados' },
+          { src: 'assets/apartamento/03-cozinha-adega.jpg', caption: 'Cozinha Gourmet, Bancada & Adega Climatizada' },
+          { src: 'assets/apartamento/04-hall-aparador.jpg', caption: 'Hall de Entrada & Aparador em Madeira e Metal' }
+        ]
+      },
+      {
+        id: 'projeto-sede',
+        title: 'Projeto Sede',
+        category: 'comercial',
+        categoryLabel: 'Comercial · Corporativo',
+        location: 'Tianguá · CE',
+        area: '780 m²',
+        materialTag: 'FACHADA METÁLICA & SETORIZAÇÃO · 780M²',
+        cover: 'assets/sede/01-fachada-capa.jpg',
+        description: 'Projeto arquitetônico e de interiores para sede corporativa de 780 m² em Tianguá - CE. Desenvolvido a partir de um estudo detalhado de fluxos operacionais e setorização para cada equipe (recepção, atendimento consultivo, salas de reunião, áreas colaborativas e convivência), combinando fachada em telha metálica trapezoidal iluminada, cobogós vazados com paisagismo, madeira amadeirada, piso vinílico, serralheria em tela metálica e iluminação linear em LED.',
+        materials: [
+          'Fachada em painel metálico trapezoidal e cobogós',
+          'Estudo ergonômico e setorização por equipes',
+          'Painéis amadeirados, piso vinílico e porcelanato',
+          'Divisórias em vidro temperado e serralheria',
+          'Perfis lineares de LED e trilhos eletrificados'
+        ],
+        gallery: [
+          { src: 'assets/sede/01-fachada-capa.jpg', caption: 'Fachada Principal ao Entardecer · Tianguá - CE' },
+          { src: 'assets/sede/02-recepcao.jpg', caption: 'Recepção Institucional & Balcão Curvo' },
+          { src: 'assets/sede/03-entrada-atendimento.jpg', caption: 'Entrada & Estações de Atendimento Consultivo' },
+          { src: 'assets/sede/04-salao-colaborativo.jpg', caption: 'Salão Colaborativo & Painel Digital' },
+          { src: 'assets/sede/05-espaco-convivencia.jpg', caption: 'Área de Descompressão & Café' },
+          { src: 'assets/sede/06-sala-conectividade.jpg', caption: 'Sala de Conectividade & Reuniões Rápidas' },
+          { src: 'assets/sede/07-planta-axonometrica.jpg', caption: 'Estudo Axonométrico · Setorização das Equipes' }
+        ]
+      },
+      {
+        id: 'residencia-vicosa',
+        title: 'Residência Viçosa',
+        category: 'residencial',
+        categoryLabel: 'Residencial · Obra Completa',
+        location: 'Ubajara · CE',
+        area: '410 m²',
+        materialTag: '3D VS. OBRA EXECUTADA · 410M²',
+        cover: 'assets/vicosa/01-sala-tv-capa.jpg',
+        description: 'Projeto completo e execução acompanhada na Serra da Ibiapaba (Ubajara - CE), abrangendo desde a ala social integrada até a suíte master, área gourmet e garagem coberta. O comparativo entre os estudos 3D e as fotografias da obra entregue comprova a fidelidade na execução dos materiais: painéis em laca brilho e marmorizados, marcenaria ripada em freijó com iluminação indireta, mármore Nero Marquina na área gourmet, porcelanato polido e forro amadeirado.',
+        materials: [
+          'Painel TV em laca off-white e rack ripado freijó',
+          'Área gourmet em mármore Nero Marquina e forro amadeirado',
+          'Cristaleira iluminada em vidro reflecta e marcenaria',
+          'Suíte master com cabeceira estofada e pendentes dourados',
+          'Garagem coberta com perfis de LED embutidos'
+        ],
+        gallery: [
+          { src: 'assets/vicosa/01-sala-tv-capa.jpg', caption: 'Obra Executada · Sala de Estar & Painel TV' },
+          { src: 'assets/vicosa/02-area-gourmet.jpg', caption: 'Obra Executada · Área Gourmet & Mármore Escuro' },
+          { src: 'assets/vicosa/03-jantar-cristaleira.jpg', caption: 'Obra Executada · Sala de Jantar & Cristaleira' },
+          { src: 'assets/vicosa/04-estudo-3d-jantar.jpg', caption: 'Estudo 3D · Integração Social & Jantar' },
+          { src: 'assets/vicosa/05-estudo-3d-living.jpg', caption: 'Estudo 3D · Living & Painel Marmorizado' },
+          { src: 'assets/vicosa/06-suite-master.jpg', caption: 'Obra Executada · Suíte Master & Iluminação' },
+          { src: 'assets/vicosa/07-garagem-coberta.jpg', caption: 'Obra Executada · Garagem Coberta & LED Linear' }
+        ]
+      }
+    ];
+
+    let currentFilter = 'all';
+
+    // Inicializar ícones Lucide
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+
+    // Preloader Arquitetônico
+    (function initPreloader() {
+      const preloader = document.getElementById('arch-preloader');
+      const bar = document.getElementById('preloader-bar');
+      const cota = document.getElementById('preloader-cota');
+      if (!preloader) return;
+
+      let progress = 0;
+      const timer = setInterval(() => {
+        progress += Math.floor(Math.random() * 18) + 12;
+        if (progress >= 100) {
+          progress = 100;
+          clearInterval(timer);
+          if (bar) bar.style.width = '100%';
+          if (cota) cota.textContent = 'COTA +3.50M · 100%';
+          setTimeout(() => {
+            preloader.classList.add('loaded');
+            document.body.classList.add('site-ready');
+            setTimeout(() => preloader.classList.add('done'), 1150);
+          }, 260);
+        } else {
+          if (bar) bar.style.width = progress + '%';
+          const meters = ((progress / 100) * 3.5).toFixed(2);
+          if (cota) cota.textContent = `COTA +${meters}M · ${progress}%`;
+        }
+      }, 90);
+    })();
+
+    // Renderizar Grade de Projetos
+    function renderProjects() {
+      const grid = document.getElementById('projects-grid');
+      if (!grid) return;
+
+      const filtered = currentFilter === 'all'
+        ? projectsData
+        : projectsData.filter(p => p.category === currentFilter);
+
+      grid.innerHTML = filtered.map((project, index) => `
+        <article
+          class="project-card liquid-glass rounded-3xl overflow-hidden group cursor-pointer flex flex-col justify-between"
+          data-project-id="${project.id}"
+          data-reticle="${project.materialTag}"
+        >
+          <div class="relative aspect-[16/11] overflow-hidden bg-charcoal">
+            <img
+              src="${project.cover}"
+              alt="${project.title} · ${project.location}"
+              loading="lazy"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-black/20"></div>
+            <div class="absolute top-4 left-4 flex items-center gap-2">
+              <span class="px-3.5 py-1.5 rounded-full liquid-glass font-wide text-[9px] tracking-[0.18em] text-sand uppercase">
+                0${index + 1} · ${project.categoryLabel}
+              </span>
+            </div>
+            <div class="absolute bottom-4 right-4 px-3.5 py-1.5 rounded-full liquid-glass font-wide text-[10px] tracking-[0.18em] text-gold uppercase">
+              ${project.area}
+            </div>
+          </div>
+
+          <div class="p-6 sm:p-8 space-y-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="font-wide text-[10px] tracking-[0.2em] text-gold uppercase">${project.location}</span>
+                <span class="font-wide text-[10px] tracking-[0.16em] text-white/45 uppercase">${project.gallery.length} vistas</span>
+              </div>
+              <h3 class="font-akira text-xl sm:text-2xl font-extrabold text-sand group-hover:text-gold transition-colors">
+                ${project.title}
+              </h3>
+              <p class="text-sm text-white/70 font-light leading-relaxed mt-3 line-clamp-3">
+                ${project.description}
+              </p>
+            </div>
+
+            <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+              <span class="font-wide text-[10px] tracking-[0.18em] text-sand/85 uppercase group-hover:text-gold transition-colors">
+                Abrir Galeria & Ficha Técnica
+              </span>
+              <span class="w-8 h-8 rounded-full liquid-pill flex items-center justify-center text-gold group-hover:translate-x-1 transition-transform">
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
       if (window.lucide) {
         lucide.createIcons();
       }
-      document.getElementById('year-now').textContent = new Date().getFullYear();
+      bindCardInteractions();
+    }
 
-      // Reflexo especular dinâmico no cartão Liquid Glass
-      document.querySelectorAll('.liquid-glass').forEach((el) => {
-        el.addEventListener('mousemove', (e) => {
-          const rect = el.getBoundingClientRect();
-          el.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
-          el.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+    // Interações nos Cartões (Mira Magnética + Reflexo Liquid Glass + Modal)
+    function bindCardInteractions() {
+      const reticle = document.getElementById('material-reticle');
+      const reticleLabel = document.getElementById('reticle-label');
+
+      document.querySelectorAll('.project-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const id = card.getAttribute('data-project-id');
+          openProjectModal(id);
+        });
+
+        card.addEventListener('mouseenter', () => {
+          if (reticle && reticleLabel) {
+            reticleLabel.textContent = card.getAttribute('data-reticle') || 'VER PROJETO';
+            reticle.classList.add('visible');
+          }
+        });
+
+        card.addEventListener('mouseleave', () => {
+          if (reticle) reticle.classList.remove('visible');
         });
       });
+    }
+
+    // Abrir Modal de Projeto
+    function openProjectModal(projectId) {
+      const project = projectsData.find(p => p.id === projectId);
+      if (!project) return;
+
+      const modal = document.getElementById('project-modal');
+      const mainImg = document.getElementById('modal-main-img');
+      const imgCaption = document.getElementById('modal-img-caption');
+      const thumbs = document.getElementById('modal-thumbs');
+      const materialsList = document.getElementById('modal-materials');
+
+      document.getElementById('modal-category').textContent = project.categoryLabel;
+      document.getElementById('modal-location').textContent = project.location;
+      document.getElementById('modal-area').textContent = `ÁREA TOTAL · ${project.area}`;
+      document.getElementById('modal-title').textContent = project.title;
+      document.getElementById('modal-description').textContent = project.description;
+
+      materialsList.innerHTML = project.materials.map(m => `
+        <li class="flex items-start gap-2">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold mt-1.5 shrink-0"></span>
+          <span>${m}</span>
+        </li>
+      `).join('');
+
+      function setActiveImage(idx) {
+        const item = project.gallery[idx];
+        mainImg.src = item.src;
+        mainImg.alt = `${project.title} - ${item.caption}`;
+        imgCaption.textContent = item.caption;
+
+        thumbs.querySelectorAll('button').forEach((btn, bIdx) => {
+          if (bIdx === idx) {
+            btn.classList.add('ring-2', 'ring-gold', 'opacity-100');
+            btn.classList.remove('opacity-55');
+          } else {
+            btn.classList.remove('ring-2', 'ring-gold', 'opacity-100');
+            btn.classList.add('opacity-55');
+          }
+        });
+      }
+
+      thumbs.innerHTML = project.gallery.map((item, idx) => `
+        <button type="button" class="aspect-[4/3] rounded-xl overflow-hidden border border-white/15 transition-all opacity-55 hover:opacity-100" data-idx="${idx}">
+          <img src="${item.src}" alt="${item.caption}" class="w-full h-full object-cover" />
+        </button>
+      `).join('');
+
+      thumbs.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          setActiveImage(Number(btn.getAttribute('data-idx')));
+        });
+      });
+
+      setActiveImage(0);
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    // Fechar Modal
+    const closeModalBtn = document.getElementById('close-modal');
+    const projectModal = document.getElementById('project-modal');
+    if (closeModalBtn && projectModal) {
+      closeModalBtn.addEventListener('click', () => {
+        projectModal.classList.add('hidden');
+        projectModal.classList.remove('flex');
+        document.body.style.overflow = '';
+      });
+      projectModal.addEventListener('click', (e) => {
+        if (e.target === projectModal) {
+          projectModal.classList.add('hidden');
+          projectModal.classList.remove('flex');
+          document.body.style.overflow = '';
+        }
+      });
+    }
+
+    // Filtros do Portfólio
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('active', 'text-sand');
+          b.classList.add('text-white/70');
+        });
+        btn.classList.add('active', 'text-sand');
+        btn.classList.remove('text-white/70');
+        currentFilter = btn.getAttribute('data-filter') || 'all';
+        renderProjects();
+      });
     });
+
+    // Acordeão FAQ
+    document.querySelectorAll('.faq-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const content = trigger.nextElementSibling;
+        const icon = trigger.querySelector('svg');
+        const isOpen = !content.classList.contains('hidden');
+
+        document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.faq-trigger svg').forEach(i => i.style.transform = 'rotate(0deg)');
+
+        if (!isOpen) {
+          content.classList.remove('hidden');
+          if (icon) icon.style.transform = 'rotate(45deg)';
+        }
+      });
+    });
+
+    // Carregamento local da Foto do Arquiteto
+    const photoInput = document.getElementById('architect-photo-input');
+    const photoImg = document.getElementById('architect-photo-img');
+    const photoPlaceholder = document.getElementById('architect-photo-placeholder');
+    if (photoInput && photoImg) {
+      photoInput.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          photoImg.src = ev.target.result;
+          photoImg.classList.remove('hidden');
+          if (photoPlaceholder) photoPlaceholder.classList.add('hidden');
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // Formulário de Briefing para WhatsApp
+    const briefingForm = document.getElementById('briefing-form');
+    if (briefingForm) {
+      briefingForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nome = document.getElementById('form-nome').value.trim();
+        const tel = document.getElementById('form-telefone').value.trim();
+        const tipo = document.getElementById('form-tipo').value;
+        const local = document.getElementById('form-local').value.trim();
+        const msg = document.getElementById('form-mensagem').value.trim();
+
+        const texto = `Olá Junior! Vim pelo seu site e gostaria de iniciar um projeto:%0A%0A` +
+          `*Nome:* ${encodeURIComponent(nome)}%0A` +
+          `*Contato:* ${encodeURIComponent(tel)}%0A` +
+          `*Escopo:* ${encodeURIComponent(tipo)}%0A` +
+          (local ? `*Cidade/Área:* ${encodeURIComponent(local)}%0A` : '') +
+          (msg ? `*Detalhes:* ${encodeURIComponent(msg)}` : '');
+
+        window.open(`https://wa.me/5588993348819?text=${texto}`, '_blank', 'noopener');
+      });
+    }
+
+    // Reflexo Liquid Glass + Movimento da Mira Magnética
+    const reticleEl = document.getElementById('material-reticle');
+    window.addEventListener('mousemove', (e) => {
+      if (reticleEl) {
+        reticleEl.style.left = `${e.clientX}px`;
+        reticleEl.style.top = `${e.clientY - 28}px`;
+      }
+      document.querySelectorAll('.liquid-glass').forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (
+          e.clientX >= rect.left - 80 &&
+          e.clientX <= rect.right + 80 &&
+          e.clientY >= rect.top - 80 &&
+          e.clientY <= rect.bottom + 80
+        ) {
+          el.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+          el.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+        }
+      });
+    }, { passive: true });
+
+    // Régua Lateral de Cota Dinâmica + Reveal ao Scroll
+    const elevationReadout = document.getElementById('elevation-readout');
+    window.addEventListener('scroll', () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = docHeight > 0 ? Math.min(1, Math.max(0, window.scrollY / docHeight)) : 0;
+      if (elevationReadout) {
+        elevationReadout.textContent = `+${(ratio * 17.5).toFixed(2)}M`;
+      }
+    }, { passive: true });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal-up').forEach(el => observer.observe(el));
+
+    // Render inicial
+    renderProjects();
   </script>
 </body>
 </html>
