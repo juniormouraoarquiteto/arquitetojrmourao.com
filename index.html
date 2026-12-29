@@ -15,6 +15,159 @@
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
+    const ptToEn = {
+      'JUNIOR MOURÃO': 'JUNIOR MOURÃO',
+      'Arquiteto e Urbanista': 'Architect and Urban Planner',
+      'ARQUITETO E URBANISTA · CAU A261529-1': 'ARCHITECT AND URBAN PLANNER · CAU A261529-1',
+      '00 · CAPA': '00 · COVER',
+      '01 · O PROFISSIONAL': '01 · THE PROFESSIONAL',
+      '02 · OBRAS': '02 · PROJECTS',
+      '03 · ESCOPO': '03 · SERVICES',
+      '04 · FAQ': '04 · FAQ',
+      '05 · CONTATO': '05 · CONTACT',
+      'O PROFISSIONAL': 'THE PROFESSIONAL',
+      'PORTFÓLIO': 'PORTFOLIO',
+      'ATUAÇÃO': 'SERVICES',
+      'CONTATO': 'CONTACT',
+      'Iniciar Projeto': 'Start a Project',
+      'ARQUITETURA · INTERIORES · REFORMA': 'ARCHITECTURE · INTERIORS · RENOVATION',
+      'TRANSFORME SEU AMBIENTE EM UMA EXPERIÊNCIA ÚNICA': 'TRANSFORM YOUR SPACE INTO A UNIQUE EXPERIENCE',
+      'Projetos residenciais e interiores concebidos a partir do seu desejo, trazendo luz natural, proporção estrutural e eficiência no desenho e nos materiais — do primeiro traço à entrega.': 'Residential and interior projects conceived from your vision, bringing natural light, structural proportion and efficiency in design and materials — from the first sketch to delivery.',
+      'QUERO MEU PROJETO': 'I WANT MY PROJECT',
+      'EXPLORAR PORTFÓLIO': 'EXPLORE PORTFOLIO',
+      '01 · O Profissional': '01 · The Professional',
+      'O lado técnico e criativo': 'The technical and creative side',
+      'A verdadeira transformação está no desejo do cliente, no desenho feito pensando nos fluxos, na ventilação e no encontro preciso entre o fixo, natural e o projetado, dentro do executável pensando na durabilidade a longo prazo.': 'True transformation begins with the client’s vision, with design that considers circulation, ventilation and the precise relationship between existing, natural and planned elements, within an executable approach designed for long-term durability.',
+      'Mais do que desenhar fachadas ou ambientes internos, acompanho a viabilidade construtiva e a execução em obra para garantir que a atmosfera projetada permaneça intacta no espaço construído conforme a necessidade do cliente.': 'More than drawing facades or interior spaces, I oversee construction feasibility and on-site execution to ensure that the designed atmosphere remains intact in the finished space according to the client’s needs.',
+      'Projetos Desenvolvidos': 'Projects Developed',
+      'Área Projetada': 'Area Designed',
+      'Anos de Atuação': 'Years of Experience',
+      'Cidades Atendidas': 'Cities Served',
+      '02 - Portfólio Selecionado': '02 - Selected Portfolio',
+      'Projetos Autorais': 'Original Projects',
+      'Todos': 'All',
+      'Residencial': 'Residential',
+      'Interiores': 'Interiors',
+      'Comercial': 'Commercial',
+      '03 · Escopo de Atuação': '03 · Scope of Services',
+      'Da concepção à entrega da chave': 'From concept to handover',
+      'Orçamento Total': 'Full Budget',
+      'Projeto Arquitetônico Completo': 'Complete Architectural Project',
+      'Estudo de implantação, insolação, ventilação cruzada, volumetria 3D realista, projeto legal e pranchas executivas completas com planejamento de custos e orçamento total da obra.': 'Site planning, solar exposure, cross ventilation, realistic 3D massing, permit drawings and complete construction documents with cost planning and the full project budget.',
+      'Arquitetura de Interiores & Marcenaria': 'Interior Architecture & Millwork',
+      'Detalhamento sob medida de marcenaria, paginação de revestimentos, projeto luminotécnico cênico, especificação de mobiliário e levantamento completo com orçamento total.': 'Custom millwork detailing, finish layout, scenographic lighting design, furniture specification and complete takeoff with a full budget.',
+      'Projetos Comerciais & Sedes Empresariais': 'Commercial Projects & Corporate Headquarters',
+      'Estudo de fluxos operacionais, setorização de equipes, acústica, identidade espacial de marca e viabilidade técnica com previsão e orçamento total de implantação.': 'Operational flow studies, team zoning, acoustics, spatial brand identity and technical feasibility with implementation planning and a full budget.',
+      'Acompanhamento Técnico & Gestão de Obra': 'Technical Follow-up & Construction Management',
+      'Visitas técnicas periódicas, compatibilização de projetos complementares, alinhamento direto com fornecedores e controle rigoroso do cronograma e orçamento total.': 'Periodic site visits, coordination of complementary projects, direct supplier alignment and strict schedule and budget control.',
+      'Perguntas Frequentes': 'Frequently Asked Questions',
+      'Como funciona o processo de projeto?': 'How does the project process work?',
+      'Começamos com uma reunião de briefing para entender sua rotina, desejos e orçamento. Em seguida, desenvolvemos o estudo preliminar com maquete eletrônica 3D realista, evoluímos para o anteprojeto e finalizamos com o projeto executivo detalhado pronto para execução em obra.': 'We start with a briefing meeting to understand your routine, wishes and budget. We then develop a preliminary study with a realistic 3D model, move to the design development stage and finish with detailed construction documents ready for execution.',
+      'Vocês atendem fora da minha cidade ou região?': 'Do you serve locations outside my city or region?',
+      'Sim. Além do atendimento presencial na região da Serra da Ibiapaba e Ceará, realizamos projetos 100% online para todo o Brasil com reuniões em vídeo, pranchas técnicas completas e listas detalhadas de materiais e fornecedores.': 'Yes. In addition to in-person service in the Serra da Ibiapaba region and across Ceará, we deliver projects 100% remotely throughout Brazil through video meetings, complete technical drawings and detailed material and supplier lists.',
+      'Quanto custa um projeto de arquitetura ou interiores?': 'How much does an architecture or interior design project cost?',
+      'O investimento varia conforme a metragem, a complexidade técnica e o nível de detalhamento (arquitetônico completo, reforma comercial, interiores ou acompanhamento). Após uma conversa inicial rápida, enviamos uma proposta personalizada e transparente.': 'The investment varies according to area, technical complexity and level of detailing (complete architecture, commercial renovation, interiors or construction follow-up). After an initial conversation, we send a customized and transparent proposal.',
+      'Qual é o prazo médio de entrega de um projeto?': 'What is the typical project delivery time?',
+      'Projetos de interiores costumam levar de 30 a 45 dias, enquanto projetos arquitetônicos completos variam de 45 a 75 dias, dependendo das aprovações em cada etapa.': 'Interior projects typically take 30 to 45 days, while complete architectural projects range from 45 to 75 days, depending on approvals at each stage.',
+      '05 · Inicie uma Conversa': '05 · Start a Conversation',
+      'Vamos tirar o seu projeto do papel?': 'Let’s turn your project into reality?',
+      'Envie os detalhes iniciais do seu terreno, imóvel ou reforma. Retornamos com uma proposta clara e alinhada aos objetivos da sua obra.': 'Send the initial details of your land, property or renovation. We will follow up with a clear proposal aligned with your project goals.',
+      'WhatsApp Direto': 'Direct WhatsApp',
+      'E-mail Oficial': 'Official Email',
+      'Seu Nome': 'Your Name',
+      'WhatsApp / Telefone': 'WhatsApp / Phone',
+      'Tipo de Projeto': 'Project Type',
+      'Projeto Arquitetônico Residencial': 'Residential Architectural Project',
+      'Arquitetura de Interiores & Reforma': 'Interior Architecture & Renovation',
+      'Projeto Comercial / Corporativo': 'Commercial / Corporate Project',
+      'Acompanhamento de Obra': 'Construction Follow-up',
+      'Cidade e Metragem Estimada': 'City and Estimated Area',
+      'Conte um pouco sobre o seu desejo': 'Tell us a little about your vision',
+      'Enviar Briefing pelo WhatsApp': 'Send Brief via WhatsApp',
+      '© 2026 Junior Mourão Arquitetura. Todos os direitos reservados.': '© 2026 Junior Mourão Architecture. All rights reserved.',
+      'WhatsApp': 'WhatsApp',
+      'Conceito & Especificação Técnica': 'Concept & Technical Specification',
+      'Materiais & Destaques': 'Materials & Highlights',
+      'Abrir Galeria & Ficha Técnica': 'Open Gallery & Technical Sheet',
+      'vistas': 'views',
+      'Fechar detalhes do projeto': 'Close project details',
+      'VER PROJETO': 'VIEW PROJECT',
+      'COTA +0.00M · 0%': 'LEVEL +0.00M · 0%',
+      'COTA +3.50M · 100%': 'LEVEL +3.50M · 100%',
+      'Ex: Maria Clara': 'Ex: Mary Clark',
+      '(88) 99999-9999': '(88) 99999-9999',
+      'Ex: Tianguá - CE · 240 m²': 'Ex: Tianguá - CE · 240 m²',
+      'Descreva suas ideias, prazo desejado ou necessidades da família/empresa...': 'Describe your ideas, desired deadline or family/business needs...',
+      'Casa Veraneio': 'Veraneio House',
+      'Residencial · Lazer': 'Residential · Leisure',
+      'Reforma Apartamento': 'Apartment Renovation',
+      'Interiores · Reforma': 'Interiors · Renovation',
+      'Sede & Unidades': 'Headquarters & Units',
+      'Comercial · Corporativo': 'Commercial · Corporate',
+      'Residência Viçosa': 'Viçosa Residence',
+      'Residencial · Obra Completa': 'Residential · Complete Build',
+      'PEDRA NATURAL & CUMARU · 830M²': 'NATURAL STONE & CUMARU · 830M²',
+      'PEDRA NATURAL & SERRALHERIA · 87M²': 'NATURAL STONE & METALWORK · 87M²',
+      'FACHADA METÁLICA & SETORIZAÇÃO · 780M²': 'METAL FACADE & SPACE PLANNING · 780M²',
+      '3D VS. OBRA EXECUTADA · 350M²': '3D VS. BUILT WORK · 350M²',
+      'Residência de veraneio com 830 m² implantada em diálogo direto com a paisagem costeira e o espelho d’água. O partido arquitetônico combina volumes puros em concreto, pórticos revestidos em pedra natural rústica, brises verticais em madeira cumaru que filtram a insolação poente e uma pérgola gourmet com abertura zenital circular que abraça a árvore existente.': 'An 830 m² vacation residence conceived in direct dialogue with the coastal landscape and reflecting pool. The architectural concept combines pure concrete volumes, portals clad in rustic natural stone, vertical cumaru wood screens that filter the afternoon sun and a gourmet pergola with a circular zenithal opening embracing the existing tree.',
+      'Reforma completa de interiores em apartamento de 87 m² marcada pela integração total entre sala de estar, jantar e cozinha gourmet. O pilar estrutural existente foi transformado no protagonista do espaço através do revestimento em pedra natural rústica em mosaico telado, dialogando com o teto em cimento queimado, estantes suspensas em serralheria preto fosco, marcenaria em madeira freijó, vidro fumê e revestimento tipo tijolinho preto brilhante na cozinha.': 'A complete interior renovation of an 87 m² apartment defined by the full integration of the living, dining and gourmet kitchen areas. The existing structural column becomes the focal point through rustic natural-stone mosaic cladding, complemented by a burnt-cement ceiling, matte-black metal shelves, freijó wood millwork, smoked glass and glossy black brick-style kitchen tile.',
+      'Projeto arquitetônico e de interiores para a sede e suas unidades, com 780 m² em Tianguá - CE. Desenvolvido a partir de um estudo detalhado de fluxos operacionais e setorização para cada equipe (recepção, atendimento consultivo, salas de reunião, áreas colaborativas e convivência), combinando fachada em telha metálica trapezoidal iluminada, cobogós vazados com paisagismo, madeira amadeirada, piso vinílico, serralheria em tela metálica e iluminação linear em LED.': 'A 780 m² architecture and interior project for a headquarters and its units in Tianguá, Ceará. Developed through a detailed study of operational flows and zoning for each team (reception, consulting, meeting rooms, collaborative areas and social spaces), combining an illuminated trapezoidal metal facade, landscaped breeze blocks, wood finishes, vinyl flooring, wire-mesh metalwork and linear LED lighting.',
+      'Projeto completo e execução acompanhada em Viçosa do Ceará - CE, na Serra da Ibiapaba, abrangendo desde a ala social integrada até a suíte master, área gourmet e garagem coberta. O comparativo entre os estudos 3D e as fotografias da obra entregue comprova a fidelidade na execução dos materiais: painéis em laca brilho e marmorizados, marcenaria ripada em freijó com iluminação indireta, mármore Nero Marquina na área gourmet, porcelanato polido e forro amadeirado.': 'A complete project with on-site supervision in Viçosa do Ceará, Ceará, in the Serra da Ibiapaba, covering the integrated social wing, master suite, gourmet area and covered garage. The comparison between 3D studies and delivered-project photographs demonstrates material execution fidelity: glossy lacquer and marble-effect panels, freijó slatted millwork with indirect lighting, Nero Marquina marble in the gourmet area, polished porcelain tile and wood-look ceiling finishes.'
+    };
+    const enToPt = Object.fromEntries(Object.entries(ptToEn).map(([pt, en]) => [en, pt]));
+    let currentLanguage = localStorage.getItem('jm-language') === 'en' ? 'en' : 'pt';
+
+    function localizedText(text) {
+      if (currentLanguage !== 'en') return text;
+      return ptToEn[text] || text;
+    }
+
+    function applyLanguage(language) {
+      currentLanguage = language;
+      document.documentElement.lang = language === 'en' ? 'en' : 'pt-BR';
+      localStorage.setItem('jm-language', language);
+
+      const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      const textNodes = [];
+      while (walker.nextNode()) textNodes.push(walker.currentNode);
+      textNodes.forEach(node => {
+        const raw = node.textContent;
+        const trimmed = raw.trim();
+        if (!trimmed) return;
+        const translated = language === 'en' ? ptToEn[trimmed] : enToPt[trimmed];
+        if (translated && translated !== trimmed) {
+          node.textContent = raw.replace(trimmed, translated);
+        }
+      });
+
+      document.querySelectorAll('[placeholder]').forEach(el => {
+        const current = el.getAttribute('placeholder');
+        const translated = language === 'en' ? ptToEn[current] : enToPt[current];
+        if (translated) el.setAttribute('placeholder', translated);
+      });
+
+      document.title = language === 'en'
+        ? 'Junior Mourão · Architect and Urban Planner'
+        : 'Junior Mourão · Arquiteto e Urbanista';
+      const metaDescription = document.querySelector('meta[name="description"]');
+      if (metaDescription) {
+        metaDescription.setAttribute('content', language === 'en'
+          ? 'Transform your space into a unique experience. Residential and interior projects designed around your vision — from the first sketch to handover.'
+          : 'Transforme seu ambiente em uma experiência única. Projetos residenciais e interiores concebidos a partir do seu desejo — do primeiro traço à entrega.');
+      }
+
+      const toggle = document.getElementById('language-toggle');
+      if (toggle) {
+        toggle.textContent = language === 'en' ? 'PT' : 'EN';
+        toggle.setAttribute('aria-label', language === 'en'
+          ? 'Mudar idioma para português'
+          : 'Alterar idioma para inglês');
+      }
+
+      if (typeof renderProjects === 'function') renderProjects();
+    }
+
     tailwind.config = {
       theme: {
         extend: {
@@ -361,6 +514,9 @@
 
       <!-- CTA WHATSAPP -->
       <div class="flex items-center gap-2.5">
+        <button type="button" id="language-toggle" aria-label="Alterar idioma para inglês" class="liquid-pill px-3 py-2 rounded-xl font-wide text-[10px] font-semibold tracking-[0.14em] text-sand uppercase" title="Alterar idioma">
+          EN
+        </button>
         <a href="https://wa.me/5588993348819?text=Ol%C3%A1%20Junior!%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20de%20arquitetura." target="_blank" rel="noopener noreferrer" class="liquid-btn-gold px-4 py-2 rounded-xl font-wide text-[10px] sm:text-xs font-semibold tracking-[0.14em] uppercase flex items-center gap-2">
           <span>Iniciar Projeto</span>
           <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
@@ -917,7 +1073,7 @@
           progress = 100;
           clearInterval(timer);
           if (bar) bar.style.width = '100%';
-          if (cota) cota.textContent = 'COTA +3.50M · 100%';
+          if (cota) cota.textContent = currentLanguage === 'en' ? 'LEVEL +3.50M · 100%' : 'COTA +3.50M · 100%';
           setTimeout(() => {
             preloader.classList.add('loaded');
             document.body.classList.add('site-ready');
@@ -944,7 +1100,7 @@
         <article
           class="project-card liquid-glass rounded-3xl overflow-hidden group cursor-pointer flex flex-col justify-between"
           data-project-id="${project.id}"
-          data-reticle="${project.materialTag}"
+          data-reticle="${localizedText(project.materialTag)}"
         >
           <div class="relative aspect-[16/11] overflow-hidden bg-charcoal">
             <img
@@ -956,7 +1112,7 @@
             <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-black/20"></div>
             <div class="absolute top-4 left-4 flex items-center gap-2">
               <span class="px-3.5 py-1.5 rounded-full liquid-glass font-wide text-[9px] tracking-[0.18em] text-sand uppercase">
-                0${index + 1} · ${project.categoryLabel}
+                0${index + 1} · ${localizedText(project.categoryLabel)}
               </span>
             </div>
             <div class="absolute bottom-4 right-4 px-3.5 py-1.5 rounded-full liquid-glass font-wide text-[10px] tracking-[0.18em] text-gold uppercase">
@@ -968,19 +1124,19 @@
             <div>
               <div class="flex items-center justify-between gap-2 mb-2">
                 <span class="font-wide text-[10px] tracking-[0.2em] text-gold uppercase">${project.location}</span>
-                <span class="font-wide text-[10px] tracking-[0.16em] text-white/45 uppercase">${project.gallery.length} vistas</span>
+                <span class="font-wide text-[10px] tracking-[0.16em] text-white/45 uppercase">${project.gallery.length} ${localizedText('vistas')}</span>
               </div>
               <h3 class="font-akira text-xl sm:text-2xl font-extrabold text-sand group-hover:text-gold transition-colors">
-                ${project.title}
+                ${localizedText(project.title)}
               </h3>
               <p class="text-sm text-white/70 font-light leading-relaxed mt-3 line-clamp-3">
-                ${project.description}
+                ${localizedText(project.description)}
               </p>
             </div>
 
             <div class="pt-4 border-t border-white/10 flex items-center justify-between">
               <span class="font-wide text-[10px] tracking-[0.18em] text-sand/85 uppercase group-hover:text-gold transition-colors">
-                Abrir Galeria & Ficha Técnica
+                ${localizedText('Abrir Galeria & Ficha Técnica')}
               </span>
               <span class="w-8 h-8 rounded-full liquid-pill flex items-center justify-center text-gold group-hover:translate-x-1 transition-transform">
                 <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
@@ -1031,24 +1187,24 @@
       const thumbs = document.getElementById('modal-thumbs');
       const materialsList = document.getElementById('modal-materials');
 
-      document.getElementById('modal-category').textContent = project.categoryLabel;
+      document.getElementById('modal-category').textContent = localizedText(project.categoryLabel);
       document.getElementById('modal-location').textContent = project.location;
-      document.getElementById('modal-area').textContent = `ÁREA TOTAL · ${project.area}`;
-      document.getElementById('modal-title').textContent = project.title;
-      document.getElementById('modal-description').textContent = project.description;
+      document.getElementById('modal-area').textContent = `${localizedText('Área Projetada')} · ${project.area}`;
+      document.getElementById('modal-title').textContent = localizedText(project.title);
+      document.getElementById('modal-description').textContent = localizedText(project.description);
 
       materialsList.innerHTML = project.materials.map(m => `
         <li class="flex items-start gap-2">
           <span class="w-1.5 h-1.5 rounded-full bg-gold mt-1.5 shrink-0"></span>
-          <span>${m}</span>
+          <span>${localizedText(m)}</span>
         </li>
       `).join('');
 
       function setActiveImage(idx) {
         const item = project.gallery[idx];
         mainImg.src = item.src;
-        mainImg.alt = `${project.title} - ${item.caption}`;
-        imgCaption.textContent = item.caption;
+        mainImg.alt = `${localizedText(project.title)} - ${localizedText(item.caption)}`;
+        imgCaption.textContent = localizedText(item.caption);
 
         thumbs.querySelectorAll('button').forEach((btn, bIdx) => {
           if (bIdx === idx) {
@@ -1139,12 +1295,19 @@
         const local = document.getElementById('form-local').value.trim();
         const msg = document.getElementById('form-mensagem').value.trim();
 
-        const texto = `Olá Junior! Vim pelo seu site e gostaria de iniciar um projeto:%0A%0A` +
-          `*Nome:* ${encodeURIComponent(nome)}%0A` +
-          `*Contato:* ${encodeURIComponent(tel)}%0A` +
-          `*Escopo:* ${encodeURIComponent(tipo)}%0A` +
-          (local ? `*Cidade/Área:* ${encodeURIComponent(local)}%0A` : '') +
-          (msg ? `*Detalhes:* ${encodeURIComponent(msg)}` : '');
+        const texto = currentLanguage === 'en'
+          ? `Hello Junior! I visited your website and would like to start a project:%0A%0A` +
+            `*Name:* ${encodeURIComponent(nome)}%0A` +
+            `*Contact:* ${encodeURIComponent(tel)}%0A` +
+            `*Scope:* ${encodeURIComponent(tipo)}%0A` +
+            (local ? `*City/Area:* ${encodeURIComponent(local)}%0A` : '') +
+            (msg ? `*Details:* ${encodeURIComponent(msg)}` : '')
+          : `Olá Junior! Vim pelo seu site e gostaria de iniciar um projeto:%0A%0A` +
+            `*Nome:* ${encodeURIComponent(nome)}%0A` +
+            `*Contato:* ${encodeURIComponent(tel)}%0A` +
+            `*Escopo:* ${encodeURIComponent(tipo)}%0A` +
+            (local ? `*Cidade/Área:* ${encodeURIComponent(local)}%0A` : '') +
+            (msg ? `*Detalhes:* ${encodeURIComponent(msg)}` : '');
 
         window.open(`https://wa.me/5588993348819?text=${texto}`, '_blank', 'noopener');
       });
@@ -1192,7 +1355,13 @@
     document.querySelectorAll('.reveal-up').forEach(el => observer.observe(el));
 
     // Render inicial
-    renderProjects();
+    const languageToggle = document.getElementById('language-toggle');
+    if (languageToggle) {
+      languageToggle.addEventListener('click', () => {
+        applyLanguage(currentLanguage === 'en' ? 'pt' : 'en');
+      });
+    }
+    applyLanguage(currentLanguage);
   </script>
 </body>
 </html>
