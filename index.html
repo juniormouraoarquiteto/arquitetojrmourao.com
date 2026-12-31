@@ -324,12 +324,12 @@
       <span id="elevation-readout" class="font-wide text-[10px] tracking-[0.2em] text-gold font-semibold">+0.00M</span>
       <div class="w-10 h-[1px] bg-white/15"></div>
       <nav class="flex flex-col items-end gap-2.5 text-[10px] font-wide tracking-[0.14em]">
-        <a href="#topo" data-cota="+0.00M" class="cota-link text-white/80 hover:text-gold transition-colors">00 · CAPA</a>
-        <a href="#sobre" data-cota="+3.50M" class="cota-link text-white/45 hover:text-gold transition-colors">01 · O PROFISSIONAL</a>
-        <a href="#projetos" data-cota="+7.00M" class="cota-link text-white/45 hover:text-gold transition-colors">02 · OBRAS</a>
-        <a href="#atuacao" data-cota="+10.50M" class="cota-link text-white/45 hover:text-gold transition-colors">03 · ESCOPO</a>
-        <a href="#faq" data-cota="+14.00M" class="cota-link text-white/45 hover:text-gold transition-colors">04 · FAQ</a>
-        <a href="#contato" data-cota="+17.50M" class="cota-link text-white/45 hover:text-gold transition-colors">05 · CONTATO</a>
+        <a id="side-cover" href="#topo" data-cota="+0.00M" class="cota-link text-white/80 hover:text-gold transition-colors">00 · CAPA</a>
+        <a id="side-professional" href="#sobre" data-cota="+3.50M" class="cota-link text-white/45 hover:text-gold transition-colors">01 · O PROFISSIONAL</a>
+        <a id="side-portfolio" href="#projetos" data-cota="+7.00M" class="cota-link text-white/45 hover:text-gold transition-colors">02 · OBRAS</a>
+        <a id="side-services" href="#atuacao" data-cota="+10.50M" class="cota-link text-white/45 hover:text-gold transition-colors">03 · ESCOPO</a>
+        <a id="side-faq" href="#faq" data-cota="+14.00M" class="cota-link text-white/45 hover:text-gold transition-colors">04 · FAQ</a>
+        <a id="side-contact" href="#contato" data-cota="+17.50M" class="cota-link text-white/45 hover:text-gold transition-colors">05 · CONTATO</a>
       </nav>
     </div>
   </aside>
@@ -346,23 +346,26 @@
         </div>
         <div class="leading-tight">
           <span class="block font-wide text-xs sm:text-sm font-semibold tracking-[0.14em] text-sand">JUNIOR MOURÃO</span>
-          <span class="block font-wide text-[9px] tracking-[0.26em] text-gold/90 uppercase">Arquiteto e Urbanista</span>
+          <span id="brand-role" class="block font-wide text-[9px] tracking-[0.26em] text-gold/90 uppercase">Arquiteto e Urbanista</span>
         </div>
       </a>
 
       <!-- LINKS DE NAVEGAÇÃO -->
       <nav class="hidden lg:flex items-center gap-7 text-xs font-wide tracking-[0.14em] text-white/75">
-        <a href="#sobre" class="hover:text-gold transition-colors">O PROFISSIONAL</a>
-        <a href="#projetos" class="hover:text-gold transition-colors">PORTFÓLIO</a>
-        <a href="#atuacao" class="hover:text-gold transition-colors">ATUAÇÃO</a>
+        <a id="nav-professional" href="#sobre" class="hover:text-gold transition-colors">O PROFISSIONAL</a>
+        <a id="nav-portfolio" href="#projetos" class="hover:text-gold transition-colors">PORTFÓLIO</a>
+        <a id="nav-services" href="#atuacao" class="hover:text-gold transition-colors">ATUAÇÃO</a>
         <a href="#faq" class="hover:text-gold transition-colors">FAQ</a>
-        <a href="#contato" class="hover:text-gold transition-colors">CONTATO</a>
+        <a id="nav-contact" href="#contato" class="hover:text-gold transition-colors">CONTATO</a>
       </nav>
 
-      <!-- CTA WHATSAPP -->
+      <!-- IDIOMA + CTA WHATSAPP -->
       <div class="flex items-center gap-2.5">
+        <button type="button" id="language-toggle" aria-label="Trocar para inglês" class="liquid-pill w-11 h-10 rounded-xl font-wide text-[10px] font-semibold tracking-[0.12em] text-sand hover:text-gold transition-colors" data-language="pt-BR">
+          EN
+        </button>
         <a href="https://wa.me/5588993348819?text=Ol%C3%A1%20Junior!%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20de%20arquitetura." target="_blank" rel="noopener noreferrer" class="liquid-btn-gold px-4 py-2 rounded-xl font-wide text-[10px] sm:text-xs font-semibold tracking-[0.14em] uppercase flex items-center gap-2">
-          <span>Iniciar Projeto</span>
+          <span id="nav-project-cta">Iniciar Projeto</span>
           <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
         </a>
       </div>
@@ -387,24 +390,24 @@
       <div class="max-w-4xl space-y-6">
         <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full liquid-pill">
           <span class="w-2 h-2 rounded-full bg-gold"></span>
-          <span class="font-wide text-[10px] sm:text-xs tracking-[0.22em] text-sand uppercase">ARQUITETURA · INTERIORES · REFORMA</span>
+          <span id="hero-tag" class="font-wide text-[10px] sm:text-xs tracking-[0.22em] text-sand uppercase">ARQUITETURA · INTERIORES · REFORMA</span>
         </div>
 
-        <h1 class="font-akira text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.12] tracking-tight text-sand uppercase" style="text-transform: uppercase;">
+        <h1 id="hero-title" class="font-akira text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.12] tracking-tight text-sand uppercase" style="text-transform: uppercase;">
           TRANSFORME SEU AMBIENTE EM UMA EXPERIÊNCIA ÚNICA
         </h1>
 
-        <p class="text-sm sm:text-base text-white/85 max-w-2xl leading-relaxed font-normal tracking-[0.06em] normal-case" style="text-transform: none;">
+        <p id="hero-description" class="text-sm sm:text-base text-white/85 max-w-2xl leading-relaxed font-normal tracking-[0.06em] normal-case" style="text-transform: none;">
           Projetos residenciais e interiores concebidos a partir do seu desejo, trazendo luz natural, proporção estrutural e eficiência no desenho e nos materiais — do primeiro traço à entrega.
         </p>
 
         <div class="pt-2 flex flex-wrap items-center gap-4">
           <a href="https://wa.me/5588993348819?text=Ol%C3%A1%20Junior!%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto." target="_blank" rel="noopener noreferrer" class="liquid-btn-gold px-7 py-4 rounded-2xl font-wide text-xs font-semibold tracking-[0.16em] uppercase inline-flex items-center gap-3">
-            <span>QUERO MEU PROJETO</span>
+            <span id="hero-project-cta">QUERO MEU PROJETO</span>
             <i data-lucide="arrow-right" class="w-4 h-4"></i>
           </a>
           <a href="#projetos" class="liquid-pill px-7 py-4 rounded-2xl font-wide text-xs font-medium tracking-[0.16em] uppercase text-sand inline-flex items-center gap-3">
-            <span>EXPLORAR PORTFÓLIO</span>
+            <span id="hero-portfolio-cta">EXPLORAR PORTFÓLIO</span>
             <i data-lucide="layers" class="w-4 h-4 text-gold"></i>
           </a>
         </div>
@@ -423,7 +426,7 @@
 
     <div class="max-w-7xl mx-auto px-4 sm:px-8">
       <div class="flex items-center gap-3 mb-10 reveal-up">
-        <span class="font-wide text-xs tracking-[0.25em] text-gold uppercase">01 · O Profissional</span>
+        <span id="professional-section-label" class="font-wide text-xs tracking-[0.25em] text-gold uppercase">01 · O Profissional</span>
         <div class="h-[1px] w-16 bg-gold/40"></div>
       </div>
 
@@ -450,13 +453,13 @@
         <!-- Coluna de Texto Técnico e Criativo + Métricas -->
         <div class="lg:col-span-9 space-y-8 reveal-up">
           <div class="space-y-5">
-            <h2 class="font-akira text-2xl sm:text-4xl font-extrabold text-sand leading-tight">
+            <h2 id="professional-title" class="font-akira text-2xl sm:text-4xl font-extrabold text-sand leading-tight">
               O lado técnico e criativo
             </h2>
-            <p class="text-base sm:text-lg text-white/80 leading-relaxed font-light">
+            <p id="professional-description-1" class="text-base sm:text-lg text-white/80 leading-relaxed font-light">
               A verdadeira transformação está no desejo do cliente, no desenho feito pensando nos fluxos, na ventilação e no encontro preciso entre o fixo, natural e o projetado, dentro do executável pensando na durabilidade a longo prazo.
             </p>
-            <p class="text-base sm:text-lg text-white/75 leading-relaxed font-light">
+            <p id="professional-description-2" class="text-base sm:text-lg text-white/75 leading-relaxed font-light">
               Mais do que desenhar fachadas ou ambientes internos, acompanho a viabilidade construtiva e a execução em obra para garantir que a atmosfera projetada permaneça intacta no espaço construído conforme a necessidade do cliente.
             </p>
           </div>
@@ -465,19 +468,19 @@
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
             <div class="liquid-glass rounded-2xl p-5">
               <span class="block font-akira text-2xl sm:text-3xl font-extrabold text-gold">+50</span>
-              <span class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mt-2">Projetos Desenvolvidos</span>
+              <span id="metric-projects" class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mt-2">Projetos Desenvolvidos</span>
             </div>
             <div class="liquid-glass rounded-2xl p-5">
               <span class="block font-akira text-2xl sm:text-3xl font-extrabold text-gold">+30.000 m²</span>
-              <span class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mt-2">Área Projetada</span>
+              <span id="metric-area" class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mt-2">Área Projetada</span>
             </div>
             <div class="liquid-glass rounded-2xl p-5">
               <span class="block font-akira text-2xl sm:text-3xl font-extrabold text-gold">+2</span>
-              <span class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mt-2">Anos de Atuação</span>
+              <span id="metric-years" class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mt-2">Anos de Atuação</span>
             </div>
             <div class="liquid-glass rounded-2xl p-5">
               <span class="block font-akira text-2xl sm:text-3xl font-extrabold text-gold">+6</span>
-              <span class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mt-2">Cidades Atendidas</span>
+              <span id="metric-cities" class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mt-2">Cidades Atendidas</span>
             </div>
           </div>
         </div>
@@ -491,20 +494,20 @@
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-up">
         <div>
           <div class="flex items-center gap-3 mb-4">
-            <span class="font-wide text-xs tracking-[0.25em] text-gold uppercase">02 - Portfólio Selecionado</span>
+            <span id="portfolio-section-label" class="font-wide text-xs tracking-[0.25em] text-gold uppercase">02 - Portfólio Selecionado</span>
             <div class="h-[1px] w-16 bg-gold/40"></div>
           </div>
-          <h2 class="font-akira text-2xl sm:text-4xl font-extrabold text-sand">
+          <h2 id="portfolio-title" class="font-akira text-2xl sm:text-4xl font-extrabold text-sand">
             Projetos Autorais
           </h2>
         </div>
 
         <!-- Filtros de Categoria -->
         <div class="flex flex-wrap gap-2" id="portfolio-filters">
-          <button type="button" data-filter="all" class="filter-btn liquid-pill active px-4 py-2 rounded-xl font-wide text-[10px] tracking-[0.16em] uppercase text-sand">Todos</button>
-          <button type="button" data-filter="residencial" class="filter-btn liquid-pill px-4 py-2 rounded-xl font-wide text-[10px] tracking-[0.16em] uppercase text-white/70">Residencial</button>
-          <button type="button" data-filter="interiores" class="filter-btn liquid-pill px-4 py-2 rounded-xl font-wide text-[10px] tracking-[0.16em] uppercase text-white/70">Interiores</button>
-          <button type="button" data-filter="comercial" class="filter-btn liquid-pill px-4 py-2 rounded-xl font-wide text-[10px] tracking-[0.16em] uppercase text-white/70">Comercial</button>
+          <button id="filter-all" type="button" data-filter="all" class="filter-btn liquid-pill active px-4 py-2 rounded-xl font-wide text-[10px] tracking-[0.16em] uppercase text-sand">Todos</button>
+          <button id="filter-residential" type="button" data-filter="residencial" class="filter-btn liquid-pill px-4 py-2 rounded-xl font-wide text-[10px] tracking-[0.16em] uppercase text-white/70">Residencial</button>
+          <button id="filter-interiors" type="button" data-filter="interiores" class="filter-btn liquid-pill px-4 py-2 rounded-xl font-wide text-[10px] tracking-[0.16em] uppercase text-white/70">Interiores</button>
+          <button id="filter-commercial" type="button" data-filter="comercial" class="filter-btn liquid-pill px-4 py-2 rounded-xl font-wide text-[10px] tracking-[0.16em] uppercase text-white/70">Comercial</button>
         </div>
       </div>
 
@@ -518,10 +521,10 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-8">
       <div class="max-w-3xl mb-14 reveal-up">
         <div class="flex items-center gap-3 mb-4">
-          <span class="font-wide text-xs tracking-[0.25em] text-gold uppercase">03 · Escopo de Atuação</span>
+          <span id="services-section-label" class="font-wide text-xs tracking-[0.25em] text-gold uppercase">03 · Escopo de Atuação</span>
           <div class="h-[1px] w-16 bg-gold/40"></div>
         </div>
-        <h2 class="font-akira text-2xl sm:text-4xl font-extrabold text-sand">
+        <h2 id="services-title" class="font-akira text-2xl sm:text-4xl font-extrabold text-sand">
           Da concepção à entrega da chave
         </h2>
       </div>
@@ -530,10 +533,10 @@
         <article class="liquid-glass rounded-3xl p-8 space-y-4 reveal-up">
           <div class="flex items-center justify-between">
             <span class="font-wide text-xs tracking-[0.22em] text-gold">01 / ARQUITETURA</span>
-            <span class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 font-wide text-[9px] tracking-[0.18em] text-gold uppercase">Orçamento Total</span>
+            <span id="service-budget-1" class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 font-wide text-[9px] tracking-[0.18em] text-gold uppercase">Orçamento Total</span>
           </div>
-          <h3 class="font-akira text-lg sm:text-xl font-bold text-sand">Projeto Arquitetônico Completo</h3>
-          <p class="text-sm sm:text-base text-white/75 leading-relaxed font-light">
+          <h3 id="service-architecture-title" class="font-akira text-lg sm:text-xl font-bold text-sand">Projeto Arquitetônico Completo</h3>
+          <p id="service-architecture-description" class="text-sm sm:text-base text-white/75 leading-relaxed font-light">
             Estudo de implantação, insolação, ventilação cruzada, volumetria 3D realista, projeto legal e pranchas executivas completas com planejamento de custos e orçamento total da obra.
           </p>
         </article>
@@ -541,10 +544,10 @@
         <article class="liquid-glass rounded-3xl p-8 space-y-4 reveal-up">
           <div class="flex items-center justify-between">
             <span class="font-wide text-xs tracking-[0.22em] text-gold">02 / INTERIORES</span>
-            <span class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 font-wide text-[9px] tracking-[0.18em] text-gold uppercase">Orçamento Total</span>
+            <span id="service-budget-2" class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 font-wide text-[9px] tracking-[0.18em] text-gold uppercase">Orçamento Total</span>
           </div>
-          <h3 class="font-akira text-lg sm:text-xl font-bold text-sand">Arquitetura de Interiores & Marcenaria</h3>
-          <p class="text-sm sm:text-base text-white/75 leading-relaxed font-light">
+          <h3 id="service-interiors-title" class="font-akira text-lg sm:text-xl font-bold text-sand">Arquitetura de Interiores & Marcenaria</h3>
+          <p id="service-interiors-description" class="text-sm sm:text-base text-white/75 leading-relaxed font-light">
             Detalhamento sob medida de marcenaria, paginação de revestimentos, projeto luminotécnico cênico, especificação de mobiliário e levantamento completo com orçamento total.
           </p>
         </article>
@@ -552,10 +555,10 @@
         <article class="liquid-glass rounded-3xl p-8 space-y-4 reveal-up">
           <div class="flex items-center justify-between">
             <span class="font-wide text-xs tracking-[0.22em] text-gold">03 / CORPORATIVO</span>
-            <span class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 font-wide text-[9px] tracking-[0.18em] text-gold uppercase">Orçamento Total</span>
+            <span id="service-budget-3" class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 font-wide text-[9px] tracking-[0.18em] text-gold uppercase">Orçamento Total</span>
           </div>
-          <h3 class="font-akira text-lg sm:text-xl font-bold text-sand">Projetos Comerciais & Sedes Empresariais</h3>
-          <p class="text-sm sm:text-base text-white/75 leading-relaxed font-light">
+          <h3 id="service-commercial-title" class="font-akira text-lg sm:text-xl font-bold text-sand">Projetos Comerciais & Sedes Empresariais</h3>
+          <p id="service-commercial-description" class="text-sm sm:text-base text-white/75 leading-relaxed font-light">
             Estudo de fluxos operacionais, setorização de equipes, acústica, identidade espacial de marca e viabilidade técnica com previsão e orçamento total de implantação.
           </p>
         </article>
@@ -563,10 +566,10 @@
         <article class="liquid-glass rounded-3xl p-8 space-y-4 reveal-up">
           <div class="flex items-center justify-between">
             <span class="font-wide text-xs tracking-[0.22em] text-gold">04 / EXECUÇÃO</span>
-            <span class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 font-wide text-[9px] tracking-[0.18em] text-gold uppercase">Orçamento Total</span>
+            <span id="service-budget-4" class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 font-wide text-[9px] tracking-[0.18em] text-gold uppercase">Orçamento Total</span>
           </div>
-          <h3 class="font-akira text-lg sm:text-xl font-bold text-sand">Acompanhamento Técnico & Gestão de Obra</h3>
-          <p class="text-sm sm:text-base text-white/75 leading-relaxed font-light">
+          <h3 id="service-construction-title" class="font-akira text-lg sm:text-xl font-bold text-sand">Acompanhamento Técnico & Gestão de Obra</h3>
+          <p id="service-construction-description" class="text-sm sm:text-base text-white/75 leading-relaxed font-light">
             Visitas técnicas periódicas, compatibilização de projetos complementares, alinhamento direto com fornecedores e controle rigoroso do cronograma e orçamento total.
           </p>
         </article>
@@ -579,10 +582,10 @@
     <div class="max-w-4xl mx-auto px-4 sm:px-8">
       <div class="mb-12 reveal-up">
         <div class="flex items-center gap-3 mb-4">
-          <span class="font-wide text-xs tracking-[0.25em] text-gold uppercase">04 · FAQ</span>
+          <span id="faq-section-label" class="font-wide text-xs tracking-[0.25em] text-gold uppercase">04 · FAQ</span>
           <div class="h-[1px] w-16 bg-gold/40"></div>
         </div>
-        <h2 class="font-akira text-2xl sm:text-4xl font-extrabold text-sand">
+        <h2 id="faq-title" class="font-akira text-2xl sm:text-4xl font-extrabold text-sand">
           Perguntas Frequentes
         </h2>
       </div>
@@ -590,40 +593,40 @@
       <div class="space-y-4" id="faq-list">
         <div class="liquid-glass rounded-2xl overflow-hidden reveal-up">
           <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4">
-            <span class="font-wide text-xs sm:text-sm font-semibold tracking-[0.06em] text-sand">Como funciona o processo de projeto?</span>
+            <span id="faq-question-1" class="font-wide text-xs sm:text-sm font-semibold tracking-[0.06em] text-sand">Como funciona o processo de projeto?</span>
             <i data-lucide="plus" class="w-4 h-4 text-gold shrink-0 transition-transform duration-300"></i>
           </button>
-          <div class="faq-content hidden px-6 pb-6 text-sm sm:text-base text-white/75 leading-relaxed font-light border-t border-white/5 pt-4">
+          <div id="faq-answer-1" class="faq-content hidden px-6 pb-6 text-sm sm:text-base text-white/75 leading-relaxed font-light border-t border-white/5 pt-4">
             Começamos com uma reunião de briefing para entender sua rotina, desejos e orçamento. Em seguida, desenvolvemos o estudo preliminar com maquete eletrônica 3D realista, evoluímos para o anteprojeto e finalizamos com o projeto executivo detalhado pronto para execução em obra.
           </div>
         </div>
 
         <div class="liquid-glass rounded-2xl overflow-hidden reveal-up">
           <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4">
-            <span class="font-wide text-xs sm:text-sm font-semibold tracking-[0.06em] text-sand">Vocês atendem fora da minha cidade ou região?</span>
+            <span id="faq-question-2" class="font-wide text-xs sm:text-sm font-semibold tracking-[0.06em] text-sand">Vocês atendem fora da minha cidade ou região?</span>
             <i data-lucide="plus" class="w-4 h-4 text-gold shrink-0 transition-transform duration-300"></i>
           </button>
-          <div class="faq-content hidden px-6 pb-6 text-sm sm:text-base text-white/75 leading-relaxed font-light border-t border-white/5 pt-4">
+          <div id="faq-answer-2" class="faq-content hidden px-6 pb-6 text-sm sm:text-base text-white/75 leading-relaxed font-light border-t border-white/5 pt-4">
             Sim. Além do atendimento presencial na região da Serra da Ibiapaba e Ceará, realizamos projetos 100% online para todo o Brasil com reuniões em vídeo, pranchas técnicas completas e listas detalhadas de materiais e fornecedores.
           </div>
         </div>
 
         <div class="liquid-glass rounded-2xl overflow-hidden reveal-up">
           <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4">
-            <span class="font-wide text-xs sm:text-sm font-semibold tracking-[0.06em] text-sand">Quanto custa um projeto de arquitetura ou interiores?</span>
+            <span id="faq-question-3" class="font-wide text-xs sm:text-sm font-semibold tracking-[0.06em] text-sand">Quanto custa um projeto de arquitetura ou interiores?</span>
             <i data-lucide="plus" class="w-4 h-4 text-gold shrink-0 transition-transform duration-300"></i>
           </button>
-          <div class="faq-content hidden px-6 pb-6 text-sm sm:text-base text-white/75 leading-relaxed font-light border-t border-white/5 pt-4">
+          <div id="faq-answer-3" class="faq-content hidden px-6 pb-6 text-sm sm:text-base text-white/75 leading-relaxed font-light border-t border-white/5 pt-4">
             O investimento varia conforme a metragem, a complexidade técnica e o nível de detalhamento (arquitetônico completo, reforma comercial, interiores ou acompanhamento). Após uma conversa inicial rápida, enviamos uma proposta personalizada e transparente.
           </div>
         </div>
 
         <div class="liquid-glass rounded-2xl overflow-hidden reveal-up">
           <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4">
-            <span class="font-wide text-xs sm:text-sm font-semibold tracking-[0.06em] text-sand">Qual é o prazo médio de entrega de um projeto?</span>
+            <span id="faq-question-4" class="font-wide text-xs sm:text-sm font-semibold tracking-[0.06em] text-sand">Qual é o prazo médio de entrega de um projeto?</span>
             <i data-lucide="plus" class="w-4 h-4 text-gold shrink-0 transition-transform duration-300"></i>
           </button>
-          <div class="faq-content hidden px-6 pb-6 text-sm sm:text-base text-white/75 leading-relaxed font-light border-t border-white/5 pt-4">
+          <div id="faq-answer-4" class="faq-content hidden px-6 pb-6 text-sm sm:text-base text-white/75 leading-relaxed font-light border-t border-white/5 pt-4">
             Projetos de interiores costumam levar de 30 a 45 dias, enquanto projetos arquitetônicos completos variam de 45 a 75 dias, dependendo das aprovações em cada etapa.
           </div>
         </div>
@@ -638,15 +641,15 @@
         <!-- Dados de Contato -->
         <div class="lg:col-span-5 space-y-6 reveal-up">
           <div class="flex items-center gap-3">
-            <span class="font-wide text-xs tracking-[0.25em] text-gold uppercase">05 · Inicie uma Conversa</span>
+            <span id="contact-section-label" class="font-wide text-xs tracking-[0.25em] text-gold uppercase">05 · Inicie uma Conversa</span>
             <div class="h-[1px] w-16 bg-gold/40"></div>
           </div>
 
-          <h2 class="font-akira text-2xl sm:text-4xl font-extrabold text-sand leading-tight">
+          <h2 id="contact-title" class="font-akira text-2xl sm:text-4xl font-extrabold text-sand leading-tight">
             Vamos tirar o seu projeto do papel?
           </h2>
 
-          <p class="text-white/75 font-light leading-relaxed">
+          <p id="contact-description" class="text-white/75 font-light leading-relaxed">
             Envie os detalhes iniciais do seu terreno, imóvel ou reforma. Retornamos com uma proposta clara e alinhada aos objetivos da sua obra.
           </p>
 
@@ -656,7 +659,7 @@
                 <i data-lucide="phone" class="w-5 h-5"></i>
               </div>
               <div>
-                <span class="block font-wide text-[9px] tracking-[0.2em] text-gold uppercase">WhatsApp Direto</span>
+                <span id="whatsapp-direct-label" class="block font-wide text-[9px] tracking-[0.2em] text-gold uppercase">WhatsApp Direto</span>
                 <span class="block text-sm sm:text-base text-sand font-medium mt-0.5 group-hover:text-gold transition-colors">(88) 99334-8819</span>
               </div>
             </a>
@@ -666,7 +669,7 @@
                 <i data-lucide="mail" class="w-5 h-5"></i>
               </div>
               <div>
-                <span class="block font-wide text-[9px] tracking-[0.2em] text-gold uppercase">E-mail Oficial</span>
+                <span id="email-official-label" class="block font-wide text-[9px] tracking-[0.2em] text-gold uppercase">E-mail Oficial</span>
                 <span class="block text-sm sm:text-base text-sand font-medium mt-0.5 group-hover:text-gold transition-colors">juniormouraoarq@gmail.com</span>
               </div>
             </a>
@@ -679,38 +682,38 @@
           <form id="briefing-form" class="liquid-glass rounded-3xl p-6 sm:p-10 space-y-6">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div>
-                <label class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">Seu Nome</label>
-                <input type="text" id="form-nome" required placeholder="Ex: Maria Clara" class="w-full px-4 py-3.5 rounded-xl bg-white/[0.04] border border-white/10 text-sand placeholder:text-white/30 focus:outline-none focus:border-gold transition-colors text-sm" />
+                <label id="form-name-label" class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">Seu Nome</label>
+                <input type="text" id="form-nome" required placeholder="Ex: Maria Clara" data-placeholder-pt="Ex: Maria Clara" data-placeholder-en="Ex: Jane Smith" class="w-full px-4 py-3.5 rounded-xl bg-white/[0.04] border border-white/10 text-sand placeholder:text-white/30 focus:outline-none focus:border-gold transition-colors text-sm" />
               </div>
               <div>
-                <label class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">WhatsApp / Telefone</label>
+                <label id="form-phone-label" class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">WhatsApp / Telefone</label>
                 <input type="tel" id="form-telefone" required placeholder="(88) 99999-9999" class="w-full px-4 py-3.5 rounded-xl bg-white/[0.04] border border-white/10 text-sand placeholder:text-white/30 focus:outline-none focus:border-gold transition-colors text-sm" />
               </div>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div>
-                <label class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">Tipo de Projeto</label>
+                <label id="form-type-label" class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">Tipo de Projeto</label>
                 <select id="form-tipo" class="w-full px-4 py-3.5 rounded-xl bg-charcoal border border-white/10 text-sand focus:outline-none focus:border-gold transition-colors text-sm">
-                  <option value="Projeto Arquitetônico Residencial">Projeto Arquitetônico Residencial</option>
-                  <option value="Arquitetura de Interiores & Reforma">Arquitetura de Interiores & Reforma</option>
-                  <option value="Projeto Comercial / Corporativo">Projeto Comercial / Corporativo</option>
-                  <option value="Acompanhamento de Obra">Acompanhamento de Obra</option>
+                  <option value="Projeto Arquitetônico Residencial" data-value-en="Residential Architectural Project">Projeto Arquitetônico Residencial</option>
+                  <option value="Arquitetura de Interiores & Reforma" data-value-en="Interior Architecture & Renovation">Arquitetura de Interiores & Reforma</option>
+                  <option value="Projeto Comercial / Corporativo" data-value-en="Commercial / Corporate Project">Projeto Comercial / Corporativo</option>
+                  <option value="Acompanhamento de Obra" data-value-en="Construction Project Management">Acompanhamento de Obra</option>
                 </select>
               </div>
               <div>
-                <label class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">Cidade e Metragem Estimada</label>
-                <input type="text" id="form-local" placeholder="Ex: Tianguá - CE · 240 m²" class="w-full px-4 py-3.5 rounded-xl bg-white/[0.04] border border-white/10 text-sand placeholder:text-white/30 focus:outline-none focus:border-gold transition-colors text-sm" />
+                <label id="form-location-label" class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">Cidade e Metragem Estimada</label>
+                <input type="text" id="form-local" placeholder="Ex: Tianguá - CE · 240 m²" data-placeholder-pt="Ex: Tianguá - CE · 240 m²" data-placeholder-en="Ex: Miami - FL · 240 m²" class="w-full px-4 py-3.5 rounded-xl bg-white/[0.04] border border-white/10 text-sand placeholder:text-white/30 focus:outline-none focus:border-gold transition-colors text-sm" />
               </div>
             </div>
 
             <div>
-              <label class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">Conte um pouco sobre o seu desejo</label>
-              <textarea id="form-mensagem" rows="4" placeholder="Descreva suas ideias, prazo desejado ou necessidades da família/empresa..." class="w-full px-4 py-3.5 rounded-xl bg-white/[0.04] border border-white/10 text-sand placeholder:text-white/30 focus:outline-none focus:border-gold transition-colors text-sm"></textarea>
+              <label id="form-message-label" class="block font-wide text-[10px] tracking-[0.18em] text-white/65 uppercase mb-2">Conte um pouco sobre o seu desejo</label>
+              <textarea id="form-mensagem" rows="4" placeholder="Descreva suas ideias, prazo desejado ou necessidades da família/empresa..." data-placeholder-pt="Descreva suas ideias, prazo desejado ou necessidades da família/empresa..." data-placeholder-en="Describe your ideas, preferred timeline or family/business requirements..." class="w-full px-4 py-3.5 rounded-xl bg-white/[0.04] border border-white/10 text-sand placeholder:text-white/30 focus:outline-none focus:border-gold transition-colors text-sm"></textarea>
             </div>
 
             <button type="submit" class="w-full liquid-btn-gold py-4 rounded-2xl font-wide text-xs font-semibold tracking-[0.18em] uppercase flex items-center justify-center gap-3">
-              <span>Enviar Briefing pelo WhatsApp</span>
+              <span id="form-submit">Enviar Briefing pelo WhatsApp</span>
               <i data-lucide="send" class="w-4 h-4"></i>
             </button>
           </form>
@@ -729,18 +732,18 @@
         </svg>
         <div class="leading-none">
           <span class="block font-wide text-[11px] font-semibold tracking-[0.16em] text-sand uppercase">JUNIOR MOURÃO</span>
-          <span class="block font-wide text-[7px] tracking-[0.28em] text-gold uppercase mt-1">ARQUITETO E URBANISTA · CAU A261529-1</span>
+          <span id="footer-role" class="block font-wide text-[7px] tracking-[0.28em] text-gold uppercase mt-1">ARQUITETO E URBANISTA · CAU A261529-1</span>
         </div>
       </div>
 
-      <p class="text-xs text-white/45 text-center sm:text-right">
+      <p id="footer-rights" class="text-xs text-white/45 text-center sm:text-right">
         © 2026 Junior Mourão Arquitetura. Todos os direitos reservados.
       </p>
     </div>
   </footer>
 
   <!-- BOTÃO FLUTUANTE WHATSAPP -->
-  <a href="https://wa.me/5588993348819?text=Ol%C3%A1%20Junior!%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp" class="fixed bottom-6 right-6 z-40 liquid-glass px-4 py-3.5 rounded-full flex items-center gap-2.5 border-gold/40 hover:scale-105 transition-transform">
+  <a id="floating-whatsapp" href="https://wa.me/5588993348819?text=Ol%C3%A1%20Junior!%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp" class="fixed bottom-6 right-6 z-40 liquid-glass px-4 py-3.5 rounded-full flex items-center gap-2.5 border-gold/40 hover:scale-105 transition-transform">
     <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
     <span class="font-wide text-[10px] tracking-[0.16em] text-sand uppercase hidden sm:inline">WhatsApp</span>
     <i data-lucide="message-circle" class="w-4 h-4 text-gold"></i>
@@ -774,12 +777,12 @@
         <!-- Descrição & Materiais -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2">
           <div class="lg:col-span-8 space-y-3">
-            <h4 class="font-wide text-xs tracking-[0.2em] text-gold uppercase">Conceito & Especificação Técnica</h4>
+            <h4 id="modal-concept-title" class="font-wide text-xs tracking-[0.2em] text-gold uppercase">Conceito & Especificação Técnica</h4>
             <p id="modal-description" class="text-sm sm:text-base text-white/80 leading-relaxed font-light"></p>
           </div>
           <div class="lg:col-span-4">
             <div class="liquid-glass rounded-2xl p-5 space-y-3">
-              <h4 class="font-wide text-[10px] tracking-[0.2em] text-gold uppercase">Materiais & Destaques</h4>
+              <h4 id="modal-materials-title" class="font-wide text-[10px] tracking-[0.2em] text-gold uppercase">Materiais & Destaques</h4>
               <ul id="modal-materials" class="space-y-2 text-xs text-white/80 font-light"></ul>
             </div>
           </div>
@@ -801,6 +804,14 @@
         materialTag: 'PEDRA NATURAL & CUMARU · 830M²',
         cover: 'assets/veraneio/01-piscina-capa.jpg',
         description: 'Residência de veraneio com 830 m² implantada em diálogo direto com a paisagem costeira e o espelho d’água. O partido arquitetônico combina volumes puros em concreto, pórticos revestidos em pedra natural rústica, brises verticais em madeira cumaru que filtram a insolação poente e uma pérgola gourmet com abertura zenital circular que abraça a árvore existente.',
+        english: {
+          title: 'Veraneio Residence',
+          categoryLabel: 'Residential · Leisure',
+          materialTag: 'NATURAL STONE & CUMARU · 830M²',
+          description: 'An 830 m² vacation residence designed in direct dialogue with the coastal landscape and reflecting pool. The architectural concept combines pure concrete volumes, rusticated natural-stone porticos, vertical cumaru wood brise-soleils that filter the afternoon sun and a gourmet pergola with a circular opening around an existing tree.',
+          materials: ['Infinity-edge pool with dark finishes', 'Pivoting brise-soleils and cumaru wood ceiling', 'Structural masonry clad in natural stone', 'Gourmet pergola with an integrated circular opening', 'Anti-slip satin porcelain tile on the pool deck'],
+          gallery: ['Overview · Pool & Social Area', 'Main Volumes & Upper Balcony', 'Gourmet Space & Pergola with Tree', 'Covered Walkway & Wood Brise-Soleils', 'Main Access & Covered Garage']
+        },
         materials: [
           'Piscina de borda infinita com revestimento escuro',
           'Brises pivotantes e forro em madeira cumaru',
@@ -826,6 +837,14 @@
         materialTag: 'PEDRA NATURAL & SERRALHERIA · 87M²',
         cover: 'assets/apartamento/01-coluna-pedra-capa.jpg',
         description: 'Reforma completa de interiores em apartamento de 87 m² marcada pela integração total entre sala de estar, jantar e cozinha gourmet. O pilar estrutural existente foi transformado no protagonista do espaço através do revestimento em pedra natural rústica em mosaico telado, dialogando com o teto em cimento queimado, estantes suspensas em serralheria preto fosco, marcenaria em madeira freijó, vidro fumê e revestimento tipo tijolinho preto brilhante na cozinha.',
+        english: {
+          title: 'Apartment Renovation',
+          categoryLabel: 'Interior Design · Renovation',
+          materialTag: 'NATURAL STONE & METALWORK · 87M²',
+          description: 'A complete renovation of an 87 m² apartment defined by the seamless integration of living, dining and gourmet kitchen areas. The existing structural column becomes a focal point through rustic natural stone mosaic, paired with a burnished cement ceiling, matte-black metal shelving, freijó wood cabinetry, smoked glass and glossy black brick-style kitchen wall finishes.',
+          materials: ['Natural-stone mosaic column and countertop', 'Burnished-cement textured ceiling', 'Matte-black metalwork and smoked glass', 'Natural freijó cabinetry and dark granite', 'Glossy black brick tile and gray porcelain'],
+          gallery: ['Stone Column & Complete Integration', 'Integrated Dining & Living Room', 'Gourmet Kitchen, Countertop & Wine Cooler', 'Entrance Hall & Wood-and-Metal Console']
+        },
         materials: [
           'Pilar e bancada em pedra natural mosaico telado',
           'Teto com textura de cimento queimado',
@@ -850,6 +869,14 @@
         materialTag: 'FACHADA METÁLICA & SETORIZAÇÃO · 780M²',
         cover: 'assets/sede/01-fachada-capa.jpg',
         description: 'Projeto arquitetônico e de interiores para a sede e suas unidades, com 780 m² em Tianguá - CE. Desenvolvido a partir de um estudo detalhado de fluxos operacionais e setorização para cada equipe (recepção, atendimento consultivo, salas de reunião, áreas colaborativas e convivência), combinando fachada em telha metálica trapezoidal iluminada, cobogós vazados com paisagismo, madeira amadeirada, piso vinílico, serralheria em tela metálica e iluminação linear em LED.',
+        english: {
+          title: 'Headquarters & Branches',
+          categoryLabel: 'Commercial · Corporate',
+          materialTag: 'METAL FAÇADE & ZONING · 780M²',
+          description: 'Architectural and interior design for the headquarters and branches, totaling 780 m² in Tianguá, Ceará. Developed through detailed operational-flow studies and team zoning (reception, consulting, meeting rooms, collaborative areas and social spaces), combining an illuminated trapezoidal metal façade, landscaped breezeblocks, wood-look finishes, vinyl flooring, expanded-metal screens and linear LED lighting.',
+          materials: ['Trapezoidal metal panel façade and breezeblocks', 'Ergonomic planning and team zoning', 'Wood-look panels, vinyl flooring and porcelain', 'Tempered-glass partitions and metalwork', 'Linear LED profiles and electrified tracks'],
+          gallery: ['Main Façade at Dusk · Tianguá - CE', 'Corporate Reception & Curved Counter', 'Entrance & Consulting Stations', 'Collaborative Hall & Digital Panel', 'Breakout & Coffee Area', 'Connectivity Room & Quick Meetings', 'Axonometric Study · Team Zoning']
+        },
         materials: [
           'Fachada em painel metálico trapezoidal e cobogós',
           'Estudo ergonômico e setorização por equipes',
@@ -877,6 +904,14 @@
         materialTag: '3D VS. OBRA EXECUTADA · 350M²',
         cover: 'assets/vicosa/01-sala-tv-capa.jpg',
         description: 'Projeto completo e execução acompanhada em Viçosa do Ceará - CE, na Serra da Ibiapaba, abrangendo desde a ala social integrada até a suíte master, área gourmet e garagem coberta. O comparativo entre os estudos 3D e as fotografias da obra entregue comprova a fidelidade na execução dos materiais: painéis em laca brilho e marmorizados, marcenaria ripada em freijó com iluminação indireta, mármore Nero Marquina na área gourmet, porcelanato polido e forro amadeirado.',
+        english: {
+          title: 'Viçosa Residence',
+          categoryLabel: 'Residential · Turnkey Project',
+          materialTag: '3D VS. BUILT PROJECT · 350M²',
+          description: 'Complete project and construction supervision in Viçosa do Ceará, in the Ibiapaba Mountains, covering the integrated social wing, master suite, gourmet area and covered garage. A comparison of 3D studies and delivered-project photographs demonstrates the faithful execution of glossy and marble-look lacquer panels, freijó slat cabinetry with indirect lighting, Nero Marquina marble in the gourmet area, polished porcelain and wood-look ceiling finishes.',
+          materials: ['Off-white lacquer TV wall and freijó slat console', 'Gourmet area in Nero Marquina marble and wood-look ceiling', 'Illuminated glass display cabinet and custom cabinetry', 'Master suite with upholstered headboard and gold pendants', 'Covered garage with recessed linear LED profiles'],
+          gallery: ['Completed Work · Living Room & TV Wall', 'Completed Work · Gourmet Area & Dark Marble', 'Completed Work · Dining Room & Display Cabinet', '3D Study · Social & Dining Integration', '3D Study · Living Room & Marble-Look Panel', 'Completed Work · Master Suite & Lighting', 'Completed Work · Covered Garage & Linear LED']
+        },
         materials: [
           'Painel TV em laca off-white e rack ripado freijó',
           'Área gourmet em mármore Nero Marquina e forro amadeirado',
@@ -897,6 +932,213 @@
     ];
 
     let currentFilter = 'all';
+    let currentLanguage = localStorage.getItem('site-language') || 'pt-BR';
+
+    const translations = {
+      'pt-BR': {
+        'hero-tag': 'ARQUITETURA · INTERIORES · REFORMA',
+        'hero-title': 'TRANSFORME SEU AMBIENTE EM UMA EXPERIÊNCIA ÚNICA',
+        'hero-description': 'Projetos residenciais e interiores concebidos a partir do seu desejo, trazendo luz natural, proporção estrutural e eficiência no desenho e nos materiais — do primeiro traço à entrega.',
+        'hero-project-cta': 'QUERO MEU PROJETO',
+        'hero-portfolio-cta': 'EXPLORAR PORTFÓLIO',
+        'brand-role': 'Arquiteto e Urbanista',
+        'footer-role': 'ARQUITETO E URBANISTA · CAU A261529-1',
+        'professional-section-label': '01 · O Profissional',
+        'portfolio-section-label': '02 - Portfólio Selecionado',
+        'services-section-label': '03 · Escopo de Atuação',
+        'faq-section-label': '04 · FAQ',
+        'contact-section-label': '05 · Inicie uma Conversa',
+        'nav-professional': 'O PROFISSIONAL',
+        'nav-portfolio': 'PORTFÓLIO',
+        'nav-services': 'ATUAÇÃO',
+        'nav-contact': 'CONTATO',
+        'nav-project-cta': 'Iniciar Projeto',
+        'side-cover': '00 · CAPA',
+        'side-professional': '01 · O PROFISSIONAL',
+        'side-portfolio': '02 · OBRAS',
+        'side-services': '03 · ESCOPO',
+        'side-faq': '04 · FAQ',
+        'side-contact': '05 · CONTATO',
+        'whatsapp-direct-label': 'WhatsApp Direto',
+        'email-official-label': 'E-mail Oficial',
+        'professional-title': 'O lado técnico e criativo',
+        'professional-description-1': 'A verdadeira transformação está no desejo do cliente, no desenho feito pensando nos fluxos, na ventilação e no encontro preciso entre o fixo, natural e o projetado, dentro do executável pensando na durabilidade a longo prazo.',
+        'professional-description-2': 'Mais do que desenhar fachadas ou ambientes internos, acompanho a viabilidade construtiva e a execução em obra para garantir que a atmosfera projetada permaneça intacta no espaço construído conforme a necessidade do cliente.',
+        'metric-projects': 'Projetos Desenvolvidos',
+        'metric-area': 'Área Projetada',
+        'metric-years': 'Anos de Atuação',
+        'metric-cities': 'Cidades Atendidas',
+        'portfolio-title': 'Projetos Autorais',
+        'filter-all': 'Todos',
+        'filter-residential': 'Residencial',
+        'filter-interiors': 'Interiores',
+        'filter-commercial': 'Comercial',
+        'services-title': 'Da concepção à entrega da chave',
+        'service-architecture-title': 'Projeto Arquitetônico Completo',
+        'service-architecture-description': 'Estudo de implantação, insolação, ventilação cruzada, volumetria 3D realista, projeto legal e pranchas executivas completas com planejamento de custos e orçamento total da obra.',
+        'service-interiors-title': 'Arquitetura de Interiores & Marcenaria',
+        'service-interiors-description': 'Detalhamento sob medida de marcenaria, paginação de revestimentos, projeto luminotécnico cênico, especificação de mobiliário e levantamento completo com orçamento total.',
+        'service-commercial-title': 'Projetos Comerciais & Sedes Empresariais',
+        'service-commercial-description': 'Estudo de fluxos operacionais, setorização de equipes, acústica, identidade espacial de marca e viabilidade técnica com previsão e orçamento total de implantação.',
+        'service-construction-title': 'Acompanhamento Técnico & Gestão de Obra',
+        'service-construction-description': 'Visitas técnicas periódicas, compatibilização de projetos complementares, alinhamento direto com fornecedores e controle rigoroso do cronograma e orçamento total.',
+        'service-budget-1': 'Orçamento Total',
+        'service-budget-2': 'Orçamento Total',
+        'service-budget-3': 'Orçamento Total',
+        'service-budget-4': 'Orçamento Total',
+        'faq-title': 'Perguntas Frequentes',
+        'faq-question-1': 'Como funciona o processo de projeto?',
+        'faq-answer-1': 'Começamos com uma reunião de briefing para entender sua rotina, desejos e orçamento. Em seguida, desenvolvemos o estudo preliminar com maquete eletrônica 3D realista, evoluímos para o anteprojeto e finalizamos com o projeto executivo detalhado pronto para execução em obra.',
+        'faq-question-2': 'Vocês atendem fora da minha cidade ou região?',
+        'faq-answer-2': 'Sim. Além do atendimento presencial na região da Serra da Ibiapaba e Ceará, realizamos projetos 100% online para todo o Brasil com reuniões em vídeo, pranchas técnicas completas e listas detalhadas de materiais e fornecedores.',
+        'faq-question-3': 'Quanto custa um projeto de arquitetura ou interiores?',
+        'faq-answer-3': 'O investimento varia conforme a metragem, a complexidade técnica e o nível de detalhamento (arquitetônico completo, reforma comercial, interiores ou acompanhamento). Após uma conversa inicial rápida, enviamos uma proposta personalizada e transparente.',
+        'faq-question-4': 'Qual é o prazo médio de entrega de um projeto?',
+        'faq-answer-4': 'Projetos de interiores costumam levar de 30 a 45 dias, enquanto projetos arquitetônicos completos variam de 45 a 75 dias, dependendo das aprovações em cada etapa.',
+        'contact-title': 'Vamos tirar o seu projeto do papel?',
+        'contact-description': 'Envie os detalhes iniciais do seu terreno, imóvel ou reforma. Retornamos com uma proposta clara e alinhada aos objetivos da sua obra.',
+        'form-name-label': 'Seu Nome',
+        'form-phone-label': 'WhatsApp / Telefone',
+        'form-type-label': 'Tipo de Projeto',
+        'form-location-label': 'Cidade e Metragem Estimada',
+        'form-message-label': 'Conte um pouco sobre o seu desejo',
+        'form-submit': 'Enviar Briefing pelo WhatsApp',
+        'footer-rights': '© 2026 Junior Mourão Arquitetura. Todos os direitos reservados.',
+        'modal-concept-title': 'Conceito & Especificação Técnica',
+        'modal-materials-title': 'Materiais & Destaques'
+      },
+      'en': {
+        'hero-tag': 'ARCHITECTURE · INTERIOR DESIGN · RENOVATION',
+        'hero-title': 'TRANSFORM YOUR SPACE INTO A UNIQUE EXPERIENCE',
+        'hero-description': 'Residential and interior design projects shaped by your vision, bringing natural light, structural proportion and efficiency in layout and materials — from the first line to the final handover.',
+        'hero-project-cta': 'START YOUR PROJECT',
+        'hero-portfolio-cta': 'EXPLORE PORTFOLIO',
+        'brand-role': 'Architect and Urban Planner',
+        'footer-role': 'ARCHITECT AND URBAN PLANNER · CAU A261529-1',
+        'professional-section-label': '01 · The Professional',
+        'portfolio-section-label': '02 - Selected Portfolio',
+        'services-section-label': '03 · Areas of Practice',
+        'faq-section-label': '04 · FAQ',
+        'contact-section-label': '05 · Start a Conversation',
+        'nav-professional': 'ABOUT',
+        'nav-portfolio': 'PORTFOLIO',
+        'nav-services': 'SERVICES',
+        'nav-contact': 'CONTACT',
+        'nav-project-cta': 'Start Project',
+        'side-cover': '00 · COVER',
+        'side-professional': '01 · ABOUT',
+        'side-portfolio': '02 · PROJECTS',
+        'side-services': '03 · SERVICES',
+        'side-faq': '04 · FAQ',
+        'side-contact': '05 · CONTACT',
+        'whatsapp-direct-label': 'Direct WhatsApp',
+        'email-official-label': 'Official Email',
+        'professional-title': 'The technical and creative side',
+        'professional-description-1': 'True transformation begins with the client’s vision and a design focused on circulation, ventilation and the precise relationship between existing structures, natural elements and built solutions, always considering long-term durability.',
+        'professional-description-2': 'More than designing façades or interiors, I oversee constructability and construction execution to ensure the planned atmosphere remains intact and fully aligned with the client’s needs.',
+        'metric-projects': 'Projects Developed',
+        'metric-area': 'Area Designed',
+        'metric-years': 'Years of Experience',
+        'metric-cities': 'Cities Served',
+        'portfolio-title': 'Selected Projects',
+        'filter-all': 'All',
+        'filter-residential': 'Residential',
+        'filter-interiors': 'Interior Design',
+        'filter-commercial': 'Commercial',
+        'services-title': 'From concept to the handover',
+        'service-architecture-title': 'Complete Architectural Project',
+        'service-architecture-description': 'Site planning, solar and ventilation studies, realistic 3D modeling, permitting documents and complete construction drawings, cost planning and a full construction budget.',
+        'service-interiors-title': 'Interior Architecture & Custom Millwork',
+        'service-interiors-description': 'Custom millwork detailing, finish layout, lighting design, furniture specifications and a complete scope with a total project budget.',
+        'service-commercial-title': 'Commercial Projects & Corporate Headquarters',
+        'service-commercial-description': 'Operational workflow studies, team zoning, acoustics, spatial brand identity and technical feasibility with implementation planning and a complete budget.',
+        'service-construction-title': 'Technical Support & Construction Management',
+        'service-construction-description': 'Periodic site visits, coordination of complementary drawings, direct supplier alignment and rigorous control of the schedule and total budget.',
+        'service-budget-1': 'Complete Budget',
+        'service-budget-2': 'Complete Budget',
+        'service-budget-3': 'Complete Budget',
+        'service-budget-4': 'Complete Budget',
+        'faq-title': 'Frequently Asked Questions',
+        'faq-question-1': 'How does the design process work?',
+        'faq-answer-1': 'We begin with a briefing meeting to understand your routine, priorities and budget. We then develop the preliminary study with realistic 3D models, advance to the design development stage and finish with detailed construction drawings ready for implementation.',
+        'faq-question-2': 'Do you work outside my city or region?',
+        'faq-answer-2': 'Yes. In addition to in-person service in the Serra da Ibiapaba region and across Ceará, we deliver projects 100% remotely throughout Brazil through video meetings, complete technical drawings and detailed material and supplier schedules.',
+        'faq-question-3': 'How much does an architectural or interior design project cost?',
+        'faq-answer-3': 'The investment varies according to area, technical complexity and level of detailing (complete architecture, commercial renovation, interiors or construction support). After a brief initial conversation, we provide a personalized, transparent proposal.',
+        'faq-question-4': 'What is the typical project delivery time?',
+        'faq-answer-4': 'Interior projects usually take 30 to 45 days, while complete architectural projects take approximately 45 to 75 days, depending on approvals at each stage.',
+        'contact-title': 'Ready to bring your project to life?',
+        'contact-description': 'Share the initial details of your site, property or renovation. We will respond with a clear proposal aligned with your project goals.',
+        'form-name-label': 'Your Name',
+        'form-phone-label': 'WhatsApp / Phone',
+        'form-type-label': 'Project Type',
+        'form-location-label': 'City and Estimated Area',
+        'form-message-label': 'Tell us about your vision',
+        'form-submit': 'Send Briefing via WhatsApp',
+        'footer-rights': '© 2026 Junior Mourão Architecture. All rights reserved.',
+        'modal-concept-title': 'Concept & Technical Specification',
+        'modal-materials-title': 'Materials & Highlights'
+      }
+    };
+
+    function applyLanguage(language) {
+      currentLanguage = language;
+      const isEnglish = language === 'en';
+      document.documentElement.lang = isEnglish ? 'en' : 'pt-BR';
+      localStorage.setItem('site-language', language);
+      document.title = isEnglish
+        ? 'Junior Mourão · Architect and Urban Planner'
+        : 'Junior Mourão · Arquiteto e Urbanista';
+      const descriptionMeta = document.querySelector('meta[name="description"]');
+      if (descriptionMeta) {
+        descriptionMeta.content = isEnglish
+          ? 'Residential and interior architecture projects shaped around your vision, natural light, proportion and material efficiency.'
+          : 'Transforme seu ambiente em uma experiência única. Projetos residenciais e interiores concebidos a partir do seu desejo.';
+      }
+
+      Object.entries(translations[language]).forEach(([id, text]) => {
+        const element = document.getElementById(id);
+        if (element) element.textContent = text;
+      });
+
+      document.querySelectorAll('[data-placeholder-pt][data-placeholder-en]').forEach(input => {
+        input.placeholder = isEnglish ? input.dataset.placeholderEn : input.dataset.placeholderPt;
+      });
+
+      document.querySelectorAll('#form-tipo option').forEach(option => {
+        if (isEnglish && option.dataset.valueEn) {
+          option.textContent = option.dataset.valueEn;
+        } else {
+          option.textContent = option.value;
+        }
+      });
+
+      const toggle = document.getElementById('language-toggle');
+      if (toggle) {
+        toggle.textContent = isEnglish ? 'PT' : 'EN';
+        toggle.dataset.language = language;
+        toggle.setAttribute('aria-label', isEnglish ? 'Switch to Portuguese' : 'Trocar para inglês');
+      }
+
+      const reticleLabel = document.getElementById('reticle-label');
+      if (reticleLabel) reticleLabel.textContent = isEnglish ? 'VIEW PROJECT' : 'VER PROJETO';
+
+      const floatingWhatsApp = document.getElementById('floating-whatsapp');
+      if (floatingWhatsApp) floatingWhatsApp.setAttribute('aria-label', isEnglish ? 'Chat on WhatsApp' : 'Conversar no WhatsApp');
+
+      const closeModal = document.getElementById('close-modal');
+      if (closeModal) closeModal.setAttribute('aria-label', isEnglish ? 'Close project details' : 'Fechar detalhes do projeto');
+
+      document.querySelectorAll('.nav-professional-label').forEach(el => {
+        el.textContent = isEnglish ? 'ABOUT' : 'O PROFISSIONAL';
+      });
+
+      renderProjects();
+    }
+
+    document.getElementById('language-toggle')?.addEventListener('click', () => {
+      applyLanguage(currentLanguage === 'en' ? 'pt-BR' : 'en');
+    });
 
     // Inicializar ícones Lucide
     if (window.lucide) {
@@ -940,23 +1182,31 @@
         ? projectsData
         : projectsData.filter(p => p.category === currentFilter);
 
-      grid.innerHTML = filtered.map((project, index) => `
+      grid.innerHTML = filtered.map((project, index) => {
+        const english = currentLanguage === 'en';
+        const title = english && project.english.title ? project.english.title : project.title;
+        const categoryLabel = english ? project.english.categoryLabel : project.categoryLabel;
+        const materialTag = english ? project.english.materialTag : project.materialTag;
+        const description = english ? project.english.description : project.description;
+        const viewsLabel = english ? 'views' : 'vistas';
+        const openLabel = english ? 'Open Gallery & Technical Sheet' : 'Abrir Galeria & Ficha Técnica';
+        return `
         <article
           class="project-card liquid-glass rounded-3xl overflow-hidden group cursor-pointer flex flex-col justify-between"
           data-project-id="${project.id}"
-          data-reticle="${project.materialTag}"
+          data-reticle="${materialTag}"
         >
           <div class="relative aspect-[16/11] overflow-hidden bg-charcoal">
             <img
               src="${project.cover}"
-              alt="${project.title} · ${project.location}"
+              alt="${title} · ${project.location}"
               loading="lazy"
               class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-black/20"></div>
             <div class="absolute top-4 left-4 flex items-center gap-2">
               <span class="px-3.5 py-1.5 rounded-full liquid-glass font-wide text-[9px] tracking-[0.18em] text-sand uppercase">
-                0${index + 1} · ${project.categoryLabel}
+                0${index + 1} · ${categoryLabel}
               </span>
             </div>
             <div class="absolute bottom-4 right-4 px-3.5 py-1.5 rounded-full liquid-glass font-wide text-[10px] tracking-[0.18em] text-gold uppercase">
@@ -968,19 +1218,19 @@
             <div>
               <div class="flex items-center justify-between gap-2 mb-2">
                 <span class="font-wide text-[10px] tracking-[0.2em] text-gold uppercase">${project.location}</span>
-                <span class="font-wide text-[10px] tracking-[0.16em] text-white/45 uppercase">${project.gallery.length} vistas</span>
+                <span class="font-wide text-[10px] tracking-[0.16em] text-white/45 uppercase">${project.gallery.length} ${viewsLabel}</span>
               </div>
               <h3 class="font-akira text-xl sm:text-2xl font-extrabold text-sand group-hover:text-gold transition-colors">
-                ${project.title}
+                ${title}
               </h3>
               <p class="text-sm text-white/70 font-light leading-relaxed mt-3 line-clamp-3">
-                ${project.description}
+                ${description}
               </p>
             </div>
 
             <div class="pt-4 border-t border-white/10 flex items-center justify-between">
               <span class="font-wide text-[10px] tracking-[0.18em] text-sand/85 uppercase group-hover:text-gold transition-colors">
-                Abrir Galeria & Ficha Técnica
+                ${openLabel}
               </span>
               <span class="w-8 h-8 rounded-full liquid-pill flex items-center justify-center text-gold group-hover:translate-x-1 transition-transform">
                 <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
@@ -988,7 +1238,8 @@
             </div>
           </div>
         </article>
-      `).join('');
+      `;
+      }).join('');
 
       if (window.lucide) {
         lucide.createIcons();
@@ -1024,6 +1275,12 @@
     function openProjectModal(projectId) {
       const project = projectsData.find(p => p.id === projectId);
       if (!project) return;
+      const english = currentLanguage === 'en';
+      const title = english && project.english.title ? project.english.title : project.title;
+      const categoryLabel = english ? project.english.categoryLabel : project.categoryLabel;
+      const description = english ? project.english.description : project.description;
+      const materials = english ? project.english.materials : project.materials;
+      const galleryCaptions = english ? project.english.gallery : project.gallery.map(item => item.caption);
 
       const modal = document.getElementById('project-modal');
       const mainImg = document.getElementById('modal-main-img');
@@ -1031,13 +1288,13 @@
       const thumbs = document.getElementById('modal-thumbs');
       const materialsList = document.getElementById('modal-materials');
 
-      document.getElementById('modal-category').textContent = project.categoryLabel;
+      document.getElementById('modal-category').textContent = categoryLabel;
       document.getElementById('modal-location').textContent = project.location;
-      document.getElementById('modal-area').textContent = `ÁREA TOTAL · ${project.area}`;
-      document.getElementById('modal-title').textContent = project.title;
-      document.getElementById('modal-description').textContent = project.description;
+      document.getElementById('modal-area').textContent = `${english ? 'TOTAL AREA' : 'ÁREA TOTAL'} · ${project.area}`;
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-description').textContent = description;
 
-      materialsList.innerHTML = project.materials.map(m => `
+      materialsList.innerHTML = materials.map(m => `
         <li class="flex items-start gap-2">
           <span class="w-1.5 h-1.5 rounded-full bg-gold mt-1.5 shrink-0"></span>
           <span>${m}</span>
@@ -1047,8 +1304,8 @@
       function setActiveImage(idx) {
         const item = project.gallery[idx];
         mainImg.src = item.src;
-        mainImg.alt = `${project.title} - ${item.caption}`;
-        imgCaption.textContent = item.caption;
+        mainImg.alt = `${title} - ${galleryCaptions[idx]}`;
+        imgCaption.textContent = galleryCaptions[idx];
 
         thumbs.querySelectorAll('button').forEach((btn, bIdx) => {
           if (bIdx === idx) {
@@ -1063,7 +1320,7 @@
 
       thumbs.innerHTML = project.gallery.map((item, idx) => `
         <button type="button" class="aspect-[4/3] rounded-xl overflow-hidden border border-white/15 transition-all opacity-55 hover:opacity-100" data-idx="${idx}">
-          <img src="${item.src}" alt="${item.caption}" class="w-full h-full object-cover" />
+          <img src="${item.src}" alt="${galleryCaptions[idx]}" class="w-full h-full object-cover" />
         </button>
       `).join('');
 
@@ -1139,14 +1396,21 @@
         const local = document.getElementById('form-local').value.trim();
         const msg = document.getElementById('form-mensagem').value.trim();
 
-        const texto = `Olá Junior! Vim pelo seu site e gostaria de iniciar um projeto:%0A%0A` +
-          `*Nome:* ${encodeURIComponent(nome)}%0A` +
-          `*Contato:* ${encodeURIComponent(tel)}%0A` +
-          `*Escopo:* ${encodeURIComponent(tipo)}%0A` +
-          (local ? `*Cidade/Área:* ${encodeURIComponent(local)}%0A` : '') +
-          (msg ? `*Detalhes:* ${encodeURIComponent(msg)}` : '');
+        const typeText = currentLanguage === 'en'
+          ? document.querySelector('#form-tipo option:checked')?.dataset.valueEn || tipo
+          : tipo;
+        const isEnglish = currentLanguage === 'en';
+        const texto = isEnglish
+          ? `Hello Junior! I visited your website and would like to start a project:%0A%0A`
+          : `Olá Junior! Vim pelo seu site e gostaria de iniciar um projeto:%0A%0A`;
+        const formText = texto +
+          `*${isEnglish ? 'Name' : 'Nome'}:* ${encodeURIComponent(nome)}%0A` +
+          `*${isEnglish ? 'Contact' : 'Contato'}:* ${encodeURIComponent(tel)}%0A` +
+          `*${isEnglish ? 'Scope' : 'Escopo'}:* ${encodeURIComponent(typeText)}%0A` +
+          (local ? `*${isEnglish ? 'City/Area' : 'Cidade/Área'}:* ${encodeURIComponent(local)}%0A` : '') +
+          (msg ? `*${isEnglish ? 'Details' : 'Detalhes'}:* ${encodeURIComponent(msg)}` : '');
 
-        window.open(`https://wa.me/5588993348819?text=${texto}`, '_blank', 'noopener');
+        window.open(`https://wa.me/5588993348819?text=${formText}`, '_blank', 'noopener');
       });
     }
 
@@ -1192,7 +1456,7 @@
     document.querySelectorAll('.reveal-up').forEach(el => observer.observe(el));
 
     // Render inicial
-    renderProjects();
+    applyLanguage(currentLanguage);
   </script>
 </body>
 </html>
