@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffffff" />
   <title>Junior Mourão · Arquiteto e Urbanista</title>
   <meta name="description" content="Transforme seu ambiente em uma experiência única. Projetos residenciais e interiores concebidos a partir do seu desejo, trazendo luz natural, proporção estrutural e eficiência no desenho e nos materiais — do primeiro traço à entrega." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M26 62V45C26 31 35 23 54 16L63 13V61C63 72 55 79 39 83L33 84.5V47C33 36 41 29 56 23L69 18V64C69 78 59 86 41 91' fill='none' stroke='%23c5a880' stroke-width='6.5' stroke-linecap='square'/%3E%3C/svg%3E" />
@@ -124,7 +125,20 @@
 
     #topo [class~="text-sand"],
     #topo [class*="text-white"] {
-      color: #f4efe6 !important;
+      color: #252525 !important;
+    }
+
+    #topo .liquid-pill,
+    #topo .liquid-btn-gold,
+    #topo .liquid-glass {
+      background: rgba(255, 255, 255, 0.92) !important;
+      border-color: rgba(30, 30, 30, 0.12) !important;
+      box-shadow: 0 18px 45px -18px rgba(30, 30, 30, 0.18) !important;
+    }
+
+    #topo > div.absolute.inset-0.bg-gradient-to-t,
+    #topo > div.absolute.inset-0.bg-gradient-to-r {
+      background: linear-gradient(to top, rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0.12)) !important;
     }
 
     #project-modal {
@@ -372,7 +386,7 @@
 
     /* Scrollbar refinada */
     ::-webkit-scrollbar { width: 6px; }
-    ::-webkit-scrollbar-track { background: #0b0b0c; }
+    ::-webkit-scrollbar-track { background: #ffffff; }
     ::-webkit-scrollbar-thumb { background: rgba(197, 168, 128, 0.35); border-radius: 999px; }
     ::-webkit-scrollbar-thumb:hover { background: rgba(197, 168, 128, 0.65); }
   </style>
