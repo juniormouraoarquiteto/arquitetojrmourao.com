@@ -40,7 +40,7 @@
 
   <style>
     :root {
-      --bg-obsidian: #0b0b0c;
+      --bg-obsidian: #ffffff;
       --gold: #c5a880;
       --gold-light: #e2cba9;
     }
@@ -51,9 +51,110 @@
 
     body {
       background-color: var(--bg-obsidian);
-      color: #f4f2ee;
+      color: #252525;
       font-family: 'Plus Jakarta Sans', sans-serif;
       overflow-x: hidden;
+    }
+
+    /* Tema claro */
+    body,
+    section,
+    footer {
+      background-color: #ffffff;
+    }
+
+    .preloader-curtain {
+      background: #ffffff;
+    }
+
+    .arch-grid-overlay {
+      border-left-color: rgba(20, 20, 20, 0.055);
+      border-right-color: rgba(20, 20, 20, 0.055);
+    }
+
+    .arch-grid-overlay > div {
+      border-right-color: rgba(20, 20, 20, 0.055);
+    }
+
+    .liquid-glass {
+      background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.96) 0%,
+        rgba(248, 248, 246, 0.92) 50%,
+        rgba(197, 168, 128, 0.055) 100%
+      );
+      border-color: rgba(30, 30, 30, 0.11);
+      box-shadow:
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.9),
+        0 18px 45px -18px rgba(30, 30, 30, 0.16);
+    }
+
+    .liquid-nav {
+      background: rgba(255, 255, 255, 0.92);
+      border-color: rgba(30, 30, 30, 0.10);
+      box-shadow:
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.95),
+        0 10px 30px -10px rgba(30, 30, 30, 0.14);
+    }
+
+    .liquid-pill {
+      background: rgba(255, 255, 255, 0.82);
+      border-color: rgba(30, 30, 30, 0.12);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.95);
+    }
+
+    [class~="text-sand"] {
+      color: #252525 !important;
+    }
+
+    [class*="text-white"] {
+      color: #62625f !important;
+    }
+
+    [class*="border-white"] {
+      border-color: rgba(30, 30, 30, 0.11) !important;
+    }
+
+    #topo [class~="text-sand"],
+    #topo [class*="text-white"],
+    #project-modal [class~="text-sand"],
+    #project-modal [class*="text-white"] {
+      color: inherit;
+    }
+
+    #topo [class~="text-sand"],
+    #topo [class*="text-white"] {
+      color: #f4efe6 !important;
+    }
+
+    #project-modal {
+      background: rgba(255, 255, 255, 0.92) !important;
+    }
+
+    #project-modal [class~="text-sand"] {
+      color: #252525 !important;
+    }
+
+    #project-modal [class*="text-white"] {
+      color: #62625f !important;
+    }
+
+    #briefing-form input,
+    #briefing-form textarea,
+    #briefing-form select,
+    #form-tipo {
+      background-color: #ffffff !important;
+      color: #252525 !important;
+      border-color: rgba(30, 30, 30, 0.12) !important;
+    }
+
+    #briefing-form input::placeholder,
+    #briefing-form textarea::placeholder {
+      color: #9a9a96 !important;
+    }
+
+    footer {
+      background: #ffffff !important;
     }
 
     /* Grade Arquitetônica de Fundo */
